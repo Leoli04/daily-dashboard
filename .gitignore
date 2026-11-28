@@ -1,8 +1,10 @@
 # ---- 快照 JSON ----
-# 构建时在工作区全新抓取，不入库：否则仓库会按每天数百 KB 线性膨胀。
-# data/ 目录本身不需要保留，tools/fetch-sources.js 用 mkdirSync(recursive) 自动创建。
-# 例外：heat-archive.json 是人气榜逐日归档（每天仅 ~30 行，体积极小），
-# 必须随仓库提交 —— Actions 全新 checkout 靠它续上周榜与趋势的时间序列。
+# 本地跑抓取会堆出大量日期快照，默认不入库（否则仓库按每天数百 KB 线性膨胀）。
+# 例外一：heat-archive.json 是人气榜逐日归档（每天仅 ~30 行，体积极小），
+#   必须随仓库提交 —— Actions 全新 checkout 靠它续上周榜与趋势的时间序列。
+# 例外二：refresh.yml 的「归档快照」步骤用 `git add -f` 强制把**最近 3 天**的
+#   日期快照提交回仓库，作为下一次抓取被 CDN 整段拒绝时沿用（carry）的底本。
+#   本地文件仍受下面这条规则约束，不会被误提交。
 data/*.json
 !data/heat-archive.json
 
