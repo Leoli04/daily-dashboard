@@ -141,7 +141,9 @@ checks.push(['快讯随快照入库且分组齐全', (() => {
 })()]);
 checks.push(['快讯源为浏览器可直连（不再依赖构建时凭证）', (() => {
   const bad = [];
-  if (lib.indexOf('api-one.wallstcn.com') < 0) bad.push('数据层未定义快讯源');
+  /* 只校验「数据层定义了快讯接口路径」，不锁死主机名 —— 主机迁移过
+     （api-one.wallstcn.com 已 NXDOMAIN，2026-11 迁至 api-one-wscn.awtmt.com）。 */
+  if (lib.indexOf('/apiv1/content/lives') < 0) bad.push('数据层未定义快讯源');
   ['newsA', 'newsHk', 'newsUs', 'newsGlobal'].forEach((id) => {
     if (!MB.byId(id)) bad.push('缺源 ' + id);
     else if (MB.byId(id).kind !== 'browser') bad.push(id + ' 不是 browser 源');
