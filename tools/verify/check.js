@@ -87,10 +87,10 @@ const PROBE = `(() => {
   const txt = (e) => e ? e.textContent.trim().replace(/\\s+/g, ' ') : '';
   const host = (h) => { try { return new URL(h).host; } catch (e) { return '?'; } };
   const panes = ['aidyn','aihot','ai7d','astock','hk','radar','astkday','market'];
-  /* 两个时间各司其职：dataDate = 当前版块的数据日期（随 tab 变），updatedAt = 抓取时刻。
+  /* 顶部只有一处时间：dataDate = 当前版块的数据日期（随 tab 变）。
      badge 是标题旁日期徽标，必须与 dataDate 同值（同一渲染源 updateChrome 写入）。 */
   const out = { url: location.href, pill: txt(q('#srcPill')), dataDate: txt(q('#dataDate')),
-    updatedAt: txt(q('#updatedAt')), badge: txt(q('#editionBadge')), tabCounts: {}, panes: {} };
+    badge: txt(q('#editionBadge')), tabCounts: {}, panes: {} };
   qa('.tabs button[data-pane]').forEach(b => { out.tabCounts[b.dataset.pane] = txt(b.querySelector('.cnt')); });
   /* 导航结构：一级 tab 顺序 + 每个分组 tab 自己的子 tab（按 data-group 分别取，不跨组混算） */
   const subBar = (g) => qa('.subtabs[data-group="' + g + '"] button[data-sub]');
@@ -247,7 +247,7 @@ const PROBE = `(() => {
     log.push('  来源 pill     = ' + pill1);
     log.push('  网络请求数   = ' + req1);
     let p = JSON.parse(await cdp.eval(PROBE));
-    log.push('  数据日期/更新于 = ' + p.dataDate + ' / ' + p.updatedAt);
+    log.push('  数据日期 = ' + p.dataDate + '  来源 = ' + p.pill);
     log.push('  tab 角标     = ' + JSON.stringify(p.tabCounts));
     log.push('  AI hero      = ' + JSON.stringify(p.ai.heroStats));
     log.push('  AI 版块      = ' + JSON.stringify(p.ai.sections));
@@ -324,7 +324,7 @@ const PROBE = `(() => {
         /* 逐版块日期：dataDate 必须随版块变，且标题徽标必须与它同值（同源渲染） */
         log.push('       数据日期=' + pp.dataDate + '  徽标=' + pp.badge
           + (pp.badge === pp.dataDate ? ' ✅同源' : ' ❌徽标与顶部不一致')
-          + '  pill=' + pp.pill + '  更新于=' + pp.updatedAt + '  横向溢出=' + pp.overflowX);
+          + '  pill=' + pp.pill + '  横向溢出=' + pp.overflowX);
         datePairs.push({ key: dk, dataDate: pp.dataDate, badge: pp.badge });
         await cdp.shot(path.join(TMP, 'tab-' + dk + '.png'), true);
       }
@@ -503,7 +503,7 @@ const PROBE = `(() => {
     log.push('  A股 表格行数 = ' + p2.astock.lhbRows);
     log.push('  人气榜 分段   = ' + JSON.stringify(p2.astkday.segs) + '  日/周=' + p2.astkday.dayEntries + '/' + p2.astkday.weekEntries);
     log.push('  雷达 总体    = ' + p2.radar.overall + ' (' + p2.radar.level + ')');
-    log.push('  数据日期/更新于 = ' + p2.dataDate + ' / ' + p2.updatedAt);
+    log.push('  数据日期 = ' + p2.dataDate + '  来源 = ' + p2.pill);
     log.push('  页面异常     = ' + (errors.length ? errors.join(' | ') : '无'));
     log.push('  缓存加载后各 tab 渲染完整性:');
     for (const k of ['aihot', 'astock', 'hk', 'astkday', 'radar']) {
@@ -529,7 +529,7 @@ const PROBE = `(() => {
     await sleep(5000);
     const p3 = JSON.parse(await cdp.eval(PROBE));
     log.push('  来源 pill     = ' + p3.pill);
-    log.push('  数据日期/更新于 = ' + p3.dataDate + ' / ' + p3.updatedAt);
+    log.push('  数据日期 = ' + p3.dataDate + '  来源 = ' + p3.pill);
     log.push('  tab 角标     = ' + JSON.stringify(p3.tabCounts));
     log.push('  AI 序号      = ' + p3.ai.idxSeq);
     log.push('  AI 版块      = ' + JSON.stringify(p3.ai.sections));

@@ -210,12 +210,12 @@ checks.push(['AI 日报不再渲染 AI HOT 外链', (() => {
   if (app.indexOf('AI HOT 条目 ↗') >= 0) bad.push('「AI HOT 条目」未删');
   return bad.length ? 'FAIL ' + bad.join('；') : true;
 })()]);
-/* 全页只允许顶部那一处时间戳：渲染层除 updateChrome 外不得再调 U.fmtBeijing，
-   也不得出现「本次更新 / 计算时间 / 抓取于 / 页面构建时间」这类二次时间标注。 */
-checks.push(['更新时间只在顶部出现一次', (() => {
+/* 全页不再展示抓取时刻：顶部只留数据日期（用户只关心数据属于哪一天）。
+   渲染层不得再调 U.fmtBeijing，也不得出现「本次更新 / 计算时间 / 抓取于 / 页面构建时间」这类二次时间标注。 */
+checks.push(['全页不展示抓取时刻', (() => {
   const bad = [];
   app.split('\n').forEach((line, i) => {
-    if (/U\.fmtBeijing\s*\(/.test(line) && line.indexOf('updatedAt') < 0) bad.push('app.js:' + (i + 1));
+    if (/U\.fmtBeijing\s*\(/.test(line)) bad.push('app.js:' + (i + 1));
   });
   ['本次更新', '计算时间', '抓取于', '分时快照', '页面构建时间'].forEach((w) => {
     if (html.indexOf(w) >= 0) bad.push('产物含「' + w + '」');
@@ -298,16 +298,16 @@ checks.push(['今日财经要闻有实时读数', (() => {
   const ok = q.filter((x) => x.price !== null).length;
   return ok === q.length ? true : 'FAIL ' + ok + '/' + q.length;
 })()]);
-/* 顶部两段时间并置：数据日期（随版块切）与更新于（抓取时刻）。
-   判据分两层 —— 产物里必须有这两处 DOM 与标签；渲染层必须由 updateChrome 统一写，
-   且「数据日期」的逐版块口径必须落在 dataDateOf 里（不能退回全页共用一个时间戳）。 */
-checks.push(['顶部并置「数据日期」与「更新于」', (() => {
+/* 顶部只回答一个问题：这块内容属于哪一天。抓取时刻不上屏（用户只关心数据是哪天的），
+   判据两层 —— 产物里必须具备「数据日期」那一处 DOM 与标签；必须不再有任何抓取时刻的痕迹。 */
+checks.push(['顶部只展示「数据日期」', (() => {
   const bad = [];
-  ['id="dataDate"', 'id="updatedAt"', 'id="editionBadge"'].forEach((w) => {
+  ['id="dataDate"', 'id="editionBadge"'].forEach((w) => {
     if (html.indexOf(w) < 0) bad.push('缺 ' + w);
   });
   if (html.indexOf('数据日期') < 0) bad.push('缺「数据日期」标签');
-  if (html.indexOf('更新于') < 0) bad.push('缺「更新于」标签');
+  if (html.indexOf('id="updatedAt"') >= 0) bad.push('抓取时刻 updatedAt 仍在');
+  if (html.indexOf('更新于') >= 0) bad.push('「更新于」标签仍在');
   /* 旧标签「数据更新时间」是单一时间戳时代的写法，必须整体消失 */
   if (html.indexOf('数据更新时间') >= 0) bad.push('旧标签「数据更新时间」仍在');
   return bad.length ? 'FAIL ' + bad.join('；') : true;

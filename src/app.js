@@ -25,12 +25,32 @@
     tabs: {},            /* key -> { data, src:'live'|'cache'|'snap', at } */
     snapshot: null,
     liveRaw: null,
+    /* 构建时沿用了上一份快照的版块（来自 snapshot.fetch.carried）。
+       只影响「当前内容确实来自快照/缓存」的情形：实时拉取成功会逐个清掉对应项。 */
+    carried: {},
     lastFail: [],
     busy: false
   };
 
   var SRC_TEXT = { live: '实时拉取', cache: '当日缓存', snap: '内置快照' };
   var SRC_CLS = { live: 'live', cache: 'cache', snap: 'snap' };
+  /* 投影版块的数据来自真源，标记也跟着真源走 */
+  var CARRY_ALIAS = { ai7d: 'aihot', astkday: 'hotlist' };
+  function carryOf(k) {
+    k = CARRY_ALIAS[k] || k;
+    return STATE.carried[k] || '';
+  }
+  /* fetch.carried 是给人看的中文串（"astock（新 0 < 旧 6）"），取括号前的源 key。
+     radar 那条只是随盘面/热搜重算的说明，不表示数据是旧的，排除。 */
+  function carriedSet(snap) {
+    var out = {};
+    var arr = (snap && snap.fetch && snap.fetch.carried) || [];
+    arr.forEach(function (s) {
+      var k = String(s).split(/[（(]/)[0].trim();
+      if (k && k !== 'radar') out[k] = 1;
+    });
+    return out;
+  }
 
   /* ------------------------------------------------------------ 缓存读写 */
   function readCache() {
@@ -49,8 +69,8 @@
       return o;
     } catch (e) { return null; }
   }
-  function writeCache(cacheDate, payloads, at) {
-    try { localStorage.setItem(CACHE_KEY, JSON.stringify({ cacheDate: cacheDate, at: at, tabs: payloads })); return true; }
+  function writeCache(cacheDate, payloads, at, carried) {
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify({ cacheDate: cacheDate, at: at, carried: carried || {}, tabs: payloads })); return true; }
     catch (e) { return false; }
   }
   /* 把 STATE.tabs 还原成「版块 -> 载荷」的纯数据映射 */
@@ -985,20 +1005,28 @@
   function updateChrome() {
     var dk = dataKey();
     var t = STATE.tabs[dk] || {};
-    /* 两个时间各司其职：「数据日期」随版块切换（内容属于哪一天），
-       「更新于」是全页共用的抓取时刻 —— 降级时各版块会停在各自的上次抓取时间。 */
+    /* 顶部只回答一个问题：这块内容属于哪一天。抓取时刻不再上屏（用户不关心页面何时拉过，
+       只关心看到的是哪天的数据）；某个版块若整块沿用了上一份快照，就把那个日期直接摆在来源位，
+       否则「数据日期」会静默倒退一天而看不出原因。 */
     var dd = dataDateOf(dk);
     document.getElementById('dataDate').textContent = dd || '—';
     var badge = document.getElementById('editionBadge');
     if (badge) badge.textContent = dd || '—';
-    document.getElementById('updatedAt').textContent = t.at ? U.fmtBeijing(t.at) : '—';
     /* 投资风险提示只在涉及投资的一级 tab 出现。判据用**一级 tab 名**（AI 动态 是资讯汇总，
        组内的「当日」「近 7 日」只是它的子 tab），不再按数据版块名判 —— 否则再加子 tab 就得跟着改。 */
     var rw = document.getElementById('riskWarn');
     if (rw) rw.classList.toggle('hide', STATE.active === 'aidyn');
     var pill = document.getElementById('srcPill');
-    pill.className = 'pill ' + (SRC_CLS[t.src] || 'snap');
-    pill.innerHTML = '<i></i>' + (SRC_TEXT[t.src] || '内置快照');
+    var old = carryOf(dk);
+    if (old) {
+      pill.className = 'pill carried';
+      pill.innerHTML = '<i></i>沿用 ' + (dd ? dd.slice(5) : '旧数据');
+      pill.title = '本版块上游抓取失败，整块沿用了上一份快照' + (dd ? '（数据日期 ' + dd + '）' : '');
+    } else {
+      pill.className = 'pill ' + (SRC_CLS[t.src] || 'snap');
+      pill.innerHTML = '<i></i>' + (SRC_TEXT[t.src] || '内置快照');
+      pill.title = '';
+    }
     document.querySelectorAll('[data-cnt]').forEach(function (el) {
       var k = el.dataset.cnt, tt = STATE.tabs[k];
       if (!tt || !tt.data) { el.textContent = '—'; return; }
@@ -1044,12 +1072,18 @@
       if (STATE.tabs[k]) return;
       STATE.tabs[k] = { data: snap.tabs[k], src: 'snap', at: snap.builtAt };
     });
+    STATE.carried = carriedSet(snap);
     patchArchive();
     syncDerived();
   }
 
-  function applyTabs(tabs, src, at) {
+  /* carried：本次写入的这批载荷里，哪些版块其实是快照沿用的。传 null 表示沿用现有判断，
+     传 'live' 之外的 src 且有值则整体替换。实时拉取成功时只清掉**这批**对应版块的标记 ——
+     被质量闸门拒掉、继续留在快照态的版块必须保留标记，否则旧数据会伪装成实时数据。 */
+  function applyTabs(tabs, src, at, carried) {
     Object.keys(tabs).forEach(function (k) { STATE.tabs[k] = { data: tabs[k], src: src, at: at }; });
+    if (carried) STATE.carried = carried;
+    else if (src === 'live') Object.keys(tabs).forEach(function (k) { delete STATE.carried[k]; });
     patchArchive();
     syncDerived();
   }
@@ -1062,7 +1096,7 @@
 
     if (!force && cache && cache.cacheDate === today) {
       applySnapshot();
-      applyTabs(cache.tabs, 'cache', cache.at);
+      applyTabs(cache.tabs, 'cache', cache.at, cache.carried || {});
       Object.keys(STATE.tabs).forEach(function (k) { STATE.tabs[k]._rendered = false; });
       renderAll();
       updateChrome();
@@ -1118,7 +1152,7 @@
       });
       applySnapshot();
       applyTabs(okTabs, 'live', r.ctx.snapshotAt);
-      writeCache(today, payloadMap(), r.ctx.snapshotAt);
+      writeCache(today, payloadMap(), r.ctx.snapshotAt, STATE.carried);
       Object.keys(STATE.tabs).forEach(function (k) { STATE.tabs[k]._rendered = false; });
       renderAll();
     } catch (e) {
