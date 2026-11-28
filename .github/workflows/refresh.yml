@@ -15,12 +15,14 @@ name: refresh-dashboard
 
 on:
   # 推送到 main 即部署一次：既让首次上线不用等定时任务，也让日后的改动自动生效。
-  # paths-ignore 排除保活提交与失败诊断目录，否则保活/诊断提交会各自再触发一趟完整构建。
+  # paths-ignore 排除保活提交、失败诊断目录、以及快照归档目录 ——
+  # 这三类都是本 workflow 自己回写的，不加排除就会各自再触发一趟完整构建。
   push:
     branches: [main]
     paths-ignore:
       - '.github/keepalive.txt'
       - 'debug/**'
+      - 'data/**'
   schedule:
     # cron 一律按 UTC 写，下面两条已换算成北京时间：
     - cron: '30 0,12 * * *' # 北京时间 08:30 与 20:30，各跑一次
@@ -97,6 +99,27 @@ jobs:
           mkdir -p dist
           node tools/build.js --out=dist/index.html
           ls -l dist
+
+      # 把当日快照与人气榜归档提交回仓库。它不是发布产物（产物走 artifact → Pages），
+      # 而是给「下一趟抓取」留兜底底本：fetch-sources.js 的 bestPrev() 依赖 data/ 下的历史
+      # 日期快照，而 CI 每次全新 checkout 时 data/ 只有 heat-archive.json，于是「个别源被
+      # CDN 整段拒绝时沿用上一份」这条兜底在 Actions 里从未生效过（只有本地重跑才触发）。
+      # 只保留最近 3 天，配合 paths-ignore 的 data/** 防止仓库膨胀与自触发。
+      # 推送失败只警告不失败 —— 归档是加固项，不该反过来阻断发布。
+      - name: 归档快照（给下一次抓取留兜底底本）
+        if: success()
+        run: |
+          set -euo pipefail
+          ls -1 data/2*.json 2>/dev/null | sort | head -n -3 | while IFS= read -r f; do rm -f "$f"; done
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "快照无变化，跳过提交"
+          else
+            git commit -m "chore(data): 快照与人气榜归档（保留最近 3 天）"
+            git push || echo "::warning::快照归档推送失败，不影响本次发布"
+          fi
 
       - uses: actions/configure-pages@v5
 

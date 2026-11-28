@@ -157,7 +157,9 @@ function loadPrevArchive() {
         else raw[t.id] = j;
         say('  ok   ' + t.id + (t.date ? '[' + t.date + ']' : '') + (t.name ? '[' + t.name + ']' : '') + '  ' + (Date.now() - t0) + 'ms');
       } catch (e) {
-        fails.push(t.id + (t.date ? '[' + t.date + ']' : '') + ': ' + e.message);
+        /* 存成结构化对象而不是拼好的字符串：snapshot-gate 需要按源 id 反查它属于哪个版块，
+           从而判断「这条失败是否已被沿用的上一份快照覆盖」。字符串形态只能整条当致命。 */
+        fails.push({ id: t.id + (t.date ? '[' + t.date + ']' : ''), message: e.message });
         say('  FAIL ' + t.id + (t.date ? '[' + t.date + ']' : '') + '  ' + e.message);
       }
       await new Promise((r) => setTimeout(r, 120));
@@ -260,7 +262,7 @@ function loadPrevArchive() {
     + '  ' + (payload.tabs.news.groups || []).map((g) => g.label + ':' + g.count).join(' '));
   say('  基线         ' + payload.tabs.astock.baseline.map((x) => x.date.slice(5) + '=' + x.count).join(' '));
   if (archOut && archOut.length) say('  归档落盘     data/heat-archive.json  ' + archOut.length + ' 个数据日');
-  if (fails.length) { say('  失败项 ' + fails.length + ' 个：'); fails.forEach((f) => say('    - ' + f)); }
+  if (fails.length) { say('  失败项 ' + fails.length + ' 个：'); fails.forEach((f) => say('    - ' + f.id + ': ' + f.message)); }
   else say('  失败项 0 个');
   if (carried.length) { say('  兜底沿用上一份快照：'); carried.forEach((c) => say('    - ' + c)); }
   say('DONE  fetched');

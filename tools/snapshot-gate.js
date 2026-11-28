@@ -57,9 +57,23 @@ if (!fs.existsSync(target)) {
     if (fetchMeta.today && fetchMeta.today !== TODAY) {
       bad.push('快照内 today=' + fetchMeta.today + ' 与期望的 ' + TODAY + ' 不一致（TZ 没生效？）');
     }
-    if (fails.length) {
-      bad.push('抓取失败 ' + fails.length + ' 项：'
-        + fails.map((f) => (f && (f.id || f.url)) || '?').join(', '));
+    /* 失败源是否已被「沿用上一份快照」兜住：查它归属的版块，若该版块这次是 carry 来的
+       且 carry 后的质量达标，说明上屏内容并不缺，这条失败不该让整趟发布失败。
+       源级失败本身照样保留在快照里如实展示，只是不再阻断发布。 */
+    const carriedTabs = new Set(carried.map((c) => String(c).split(/[（(]/)[0].trim()));
+    const srcIdOf = (f) => (typeof f === 'string'
+      ? f.split(':')[0]
+      : String((f && (f.id || f.url)) || '')).replace(/\[[\s\S]*$/, '').trim();
+    const coveredByCarry = (f) => {
+      const src = MB.byId(srcIdOf(f));
+      return !!(src && carriedTabs.has(src.tab) && MB.qualityOf(src.tab, tabs[src.tab]) > 0);
+    };
+    const fatal = fails.filter((f) => !coveredByCarry(f));
+    const covered = fails.length - fatal.length;
+
+    if (fatal.length) {
+      bad.push('抓取失败 ' + fatal.length + ' 项：'
+        + fatal.map((f) => (typeof f === 'string' ? f.split(':')[0] : (f && (f.id || f.url))) || '?').join(', '));
     }
 
     TABS.forEach(function (k) {
@@ -69,9 +83,10 @@ if (!fs.existsSync(target)) {
       else if (!(q > 0)) bad.push('版块数据为空或质量不足 ' + k + '（quality=' + q + '）');
     });
 
-    /* 沿用上一份快照说明本轮抓取不完整。CI 是全新 checkout、没有历史快照故不会发生；
-       本地重跑时属正常行为，所以只提示不判失败。 */
+    /* 沿用上一份快照说明本轮抓取不完整。CI 每次都是全新 checkout，靠 workflow 的
+       「归档快照」步骤把最近几天的快照提交回仓库，才有底本可沿；本地重跑时天然有。 */
     if (carried.length) lines.push('提示    有版块沿用了上一份快照：' + carried.join(' / '));
+    if (covered > 0) lines.push('兜底    ' + covered + ' 项失败已由沿用快照覆盖，不阻断发布');
   }
 }
 
