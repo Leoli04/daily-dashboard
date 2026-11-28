@@ -65,15 +65,17 @@ jobs:
       - name: 抓取数据源（不健康则重试，最多 3 次）
         run: |
           set -euo pipefail
+          # --force 是必须的：仓库里已经入库「最近 3 天快照」（含当日那份），
+          # 不加 --force 会命中「当日快照已存在则跳过」，晚上那次就只是复用早上的数据。
+          # 覆盖当日快照不会弄丢兜底底本：fetch-sources 先取 bestPrev() 比对、最后才落盘，
+          # 所以拿到的 prev 始终是覆盖前那一版。
+          # 重试时也不再删 data/*.json —— 删了就把 carry 底本一起删掉了（曾造成第二轮无兜底可沿）。
           for i in 1 2 3; do
-            if node tools/fetch-sources.js && node tools/snapshot-gate.js; then
+            if node tools/fetch-sources.js --force && node tools/snapshot-gate.js; then
               echo "抓取 + 闸门通过（第 ${i} 次）"
               exit 0
             fi
-            echo "第 ${i} 次未通过，清掉日期快照后重试"
-            # 只删日期快照（2026-xx-xx.json），保留 data/heat-archive.json ——
-            # 人气榜逐日归档也匹配 *.json，曾把它一起删掉导致 CI 里周榜/趋势退化成单日。
-            rm -f data/2*.json
+            echo "第 ${i} 次未通过，20 秒后重抓"
             sleep 20
           done
           echo "三次都未通过，放弃发布"
