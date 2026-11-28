@@ -41,6 +41,12 @@ jobs:
   build:
     # 保活那一趟不重复构建
     if: github.event_name != 'schedule' || github.event.schedule != '0 4 1 * *'
+    # 失败诊断步骤要 git push debug/ 到仓库，需要 contents: write。
+    # job 级 permissions 会整体覆盖 workflow 级，所以 pages / id-token 必须一并重复声明。
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     env:
       TZ: Asia/Shanghai
