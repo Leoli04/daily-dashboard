@@ -1,0 +1,222 @@
+  人气榜归档种子：5 个数据日（2026-09-16 — 2026-11-28）
+=== 阶段 1：解析交易日
+  ok   aihot  1057ms
+  ok   aihotItems  548ms
+  ok   hotHour  1682ms
+  ok   hotDay  401ms
+  ok   hkQuotes  1718ms
+  ok   newsA  1004ms
+  ok   newsHk  413ms
+  ok   newsUs  377ms
+  ok   newsGlobal  327ms
+  ok   lhbRange  1663ms
+  解析出参考交易日 tradeDate = 2026-11-27（今日非交易日或当日数据未出）
+  基线日期（用于涨停家数分位）：2026-11-26, 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-20, 2026-11-19
+=== 阶段 2：抓取其余数据源
+  ok   ztpool  1076ms
+  ok   ztpoolHist[2026-11-26]  256ms
+  ok   ztpoolHist[2026-11-25]  266ms
+  ok   ztpoolHist[2026-11-24]  271ms
+  ok   ztpoolHist[2026-11-23]  261ms
+  ok   ztpoolHist[2026-11-20]  247ms
+  ok   ztpoolHist[2026-11-19]  264ms
+  retry 1/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 2/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 3/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 4/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 5/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  host-fallback → push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt
+  retry 1/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 2/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 3/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 4/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 5/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  FAIL indUp  非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 1/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 2/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 3/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 4/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 5/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  host-fallback → push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt
+  retry 1/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 2/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 3/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 4/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 5/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  FAIL indDown  非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 1/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 2/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 3/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 4/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 5/5  https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&flt  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  host-fallback → push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt
+  retry 1/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 2/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 3/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 4/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  retry 5/5  https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=  ← 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  FAIL conUp  非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+  ok   thsBlock  11737ms
+  ok   thsLimit  480ms
+  ok   indices  1609ms
+  ok   margin  1968ms
+=== 归一化 + 组装
+WROTE data/2026-11-28.json  (326.1 KB)
+  AI 日报      dataDate=2026-11-28  条数=3  模型发布:0 产品发布:0 行业动态:1 论文研究:0 技巧与观点:2
+  AI 近7日     72 条  模型与能力:5 产品与应用:14 技巧与观点:12 行业动态:18 论文研究:15 opinion:8  跨度 2026-11-21 — 2026-11-27
+  财经市场·市场情绪 tradeDate=2026-11-27  龙虎榜=74家  涨停=413  封板率=91%  行业=0
+  人气榜       日榜=30  小时榜（不上屏，供雷达算热度集中度）=30  归档=5 个数据日  周榜=30 只（近 5 日累计）
+  财经市场·风险雷达 总体=59（中等）  广度:97 拥挤:74 杠杆:1 热度:88 分化:40
+  财经市场·今日要闻   13/13 个品种有数据  恒指 22694.77 +2.11%
+  财经市场·当天快讯   72 条 / 2026-11-28  A股:29 港股:15 美股:13 全球:15
+  基线         11-19=23 11-20=28 11-23=146 11-24=55 11-25=51 11-26=65
+  归档落盘     data/heat-archive.json  5 个数据日
+  失败项 3 个：
+    - indUp: 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+    - indDown: 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+    - conUp: 非 JSON 响应（502）：<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>ngin
+DONE  fetched
