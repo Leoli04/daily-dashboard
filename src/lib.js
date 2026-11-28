@@ -144,7 +144,7 @@
      「null」，服务端就回 ACAO: null，浏览器判定为匹配而放行（已用真实 Chrome 复验：
      HTTP 200 + ACAO=null + 无 loadingFailed 事件）。故本源**不需要** JSONP 或代理，
      既是实时层也是快照层。 */
-  var WSC = 'https://api-one.wallstcn.com/apiv1/content/lives';
+  var WSC = 'https://api-one-wscn.awtmt.com/apiv1/content/lives';
 
   /* ------------------------------------------------ 同族备用域名（传输层兜底）
      主域名会「整段瞬时拦截」（见 fetch-sources.js 顶部的对照实验结论），此时同族域名常常仍可达：
