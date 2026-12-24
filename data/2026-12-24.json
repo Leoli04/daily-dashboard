@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T19:11:30.955Z",
- "builtAtBj": "2026-12-24 03:11",
+ "builtAt": "2026-12-24T06:29:26.104Z",
+ "builtAtBj": "2026-12-24 14:29",
  "ctx": {
   "today": "2026-12-24",
   "tradeDate": "2026-12-23",
@@ -17,14 +17,14 @@
  "tabs": {
   "aihot": {
    "present": true,
-   "dataDate": "2026-12-23",
+   "dataDate": "2026-12-24",
    "sourceLabel": "AI HOT 日报",
-   "sourceUrl": "https://aihot.news/daily/2026-12-23",
+   "sourceUrl": "https://aihot.news/daily/2026-12-24",
    "report": {
-    "date": "2026-12-23",
-    "generatedAt": "2026-12-23T00:00:00.445Z",
-    "windowStart": "2026-12-22T00:00:00.000Z",
-    "windowEnd": "2026-12-23T00:00:00.000Z"
+    "date": "2026-12-24",
+    "generatedAt": "2026-12-24T00:00:00.299Z",
+    "windowStart": "2026-12-23T00:00:00.000Z",
+    "windowEnd": "2026-12-24T00:00:00.000Z"
    },
    "sections": [
     {
@@ -34,42 +34,32 @@
      "items": [
       {
        "idx": 1,
-       "title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
-       "source": "Moonshot AI：Kimi Blog",
-       "summary": "Moonshot AI 发布 Kimi K3.2 Flash，定位更快、更便宜的日常模型，支持 1M 上下文窗口和图像、视频输入，今日起在 Kimi.com、Kimi Work、Kimi Code 和 Kimi app 上线，API 和权重将在未来几周开放。",
-       "url": "https://www.kimi.com/blog/kimi-k3-2-flash",
-       "orig": "https://www.kimi.com/blog/kimi-k3-2-flash",
-       "entry": "https://aihot.news/items/r7esqa8l2ajp38b7t1g75e2os",
+       "title": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型",
+       "source": "X：智谱 Z.ai (@Zai_org)",
+       "summary": "智谱 Z.ai 宣布 GLM-5.4 现已开放权重，这是其首个基于 Loop Transformer 架构的旗舰模型。模型支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署，权重发布在 https://huggingface.co/zai-org/GLM-5.4。",
+       "url": "https://x.com/Zai_org/status/2135764857261838341",
+       "orig": "https://x.com/Zai_org/status/2135764857261838341",
+       "entry": "https://aihot.news/items/hxbj8e55vff0f2q7icfaqk9yr",
        "altUrl": ""
       },
       {
        "idx": 2,
-       "title": "Cognition 实测 Claude Opus 5.6 以 57.6% 居 FrontierCode 2.0 编码榜首",
-       "source": "X：Cognition (@cognition)",
-       "summary": "Cognition 发布 FrontierCode 2.0 基准结果，Claude Opus 5.6 得分 57.6%，领先此前最高分 7.4 个百分点，称其为所测过的最强编码模型。Claude Sonnet 5.6 以 52.1% 刷新价格性能标准，两者现已在 Devin 中可用。",
-       "url": "https://x.com/cognition/status/2135099163721240932",
-       "orig": "https://x.com/cognition/status/2135099163721240932",
-       "entry": "https://aihot.news/items/zfzwxfa91mgzw3tn66ojfjojc",
+       "title": "https://x.com/arena/status/2135240297693266172",
+       "source": "X：Arena (@arena)",
+       "summary": "https://x.com/arena/status/2135240297693266172",
+       "url": "https://x.com/arena/status/2135758678267666803",
+       "orig": "https://x.com/arena/status/2135758678267666803",
+       "entry": "https://aihot.news/items/yj9u3etywnn4jz1cmkhzoidum",
        "altUrl": ""
       },
       {
        "idx": 3,
-       "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
-       "source": "The Decoder：AI News（RSS）",
-       "summary": "OpenAI 在 Daybreak 安全计划中推出专注漏洞挖掘与修复的 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 的成功率在 Chrome 渲染引擎中执行任意代码，高于 Gemini Titanium 的 63.5% 和 Claude Mythos 5.2 的 36.5%，且输出 token 明显更少。",
-       "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-       "orig": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-       "entry": "https://aihot.news/items/slk6uh78mx8imgimnx0qed815",
-       "altUrl": ""
-      },
-      {
-       "idx": 4,
-       "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
-       "source": "X：Arena (@arena)",
-       "summary": "Arena 公布 Claude Sonnet 5.6 (Max) 的真实世界评测结果，以 1346 分在 Agent Arena Index 首秀第 4 名，基于 6.9K 真实智能体会话，比 Sonnet 5.5 (Max) 高 56 分。",
-       "url": "https://x.com/arena/status/2135481304460530094",
-       "orig": "https://x.com/arena/status/2135481304460530094",
-       "entry": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp",
+       "title": "蚂蚁 Venus 团队发布多模态 MoE 智能体模型 Agent-Venus-125BA6B 与 35BA3B",
+       "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+       "summary": "蚂蚁 Venus 团队发布 Agent-Venus 系列多模态 MoE 智能体模型，面向工具、文件、浏览器和桌面应用操作，权重已在 Hugging Face 开放，含 125BA6B（基座 Qwen3.8-Flash-Next）和 35BA3B（基座 Qwen4-35B-A3B）两款。",
+       "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+       "orig": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+       "entry": "https://aihot.news/items/qeo4xzr1jnr7j1drko0skwzzt",
        "altUrl": ""
       }
      ]
@@ -78,18 +68,7 @@
      "key": "product",
      "label": "产品发布 / 更新",
      "accent": "#4fd1a5",
-     "items": [
-      {
-       "idx": 5,
-       "title": "vLLM 从第一天起支持 Meta 29.6B 多模态模型 Muse Glimmer 1.5",
-       "source": "vLLM 官方博客（RSS）",
-       "summary": "Meta 发布 29.6B 参数、1M token 上下文的多模态模型 Muse Glimmer 1.5，采用三滑窗层加一全局层重复 13 次的 52 层架构，以 Apache 2.0 提供 BF16、NVFP4 和 INT4 检查点。",
-       "url": "https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5",
-       "orig": "https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5",
-       "entry": "https://aihot.news/items/cu6hdvdqdy7kv9xxfbdc33dys",
-       "altUrl": ""
-      }
-     ]
+     "items": []
     },
     {
      "key": "industry",
@@ -97,33 +76,33 @@
      "accent": "#e0a94a",
      "items": [
       {
+       "idx": 4,
+       "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "summary": "作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调",
+       "url": "https://x.com/rohanpaul_ai/status/2135854397049750001",
+       "orig": "https://x.com/rohanpaul_ai/status/2135854397049750001",
+       "entry": "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7",
+       "altUrl": ""
+      },
+      {
+       "idx": 5,
+       "title": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”",
+       "source": "IT之家·人工智能",
+       "summary": "据 CNBC 报道，英伟达 2026 年投入至少 700 亿美元投向 AI 企业，参与 148 轮融资，较 2025 年的 97 轮大幅增长，获称“AI 央行”。",
+       "url": "https://www.ithome.com/1/046/558.htm",
+       "orig": "https://www.ithome.com/1/046/558.htm",
+       "entry": "https://aihot.news/items/akp9bo6ipq1yvb7esr0ovmb8z",
+       "altUrl": ""
+      },
+      {
        "idx": 6,
-       "title": "美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战",
-       "source": "Ars Technica：AI（RSS）",
-       "summary": "美国国会以 331 比 0 全票通过 Export Controls Modernization Act，包含要求对中国等国出口先进 AI 芯片需许可证的 AI OVERWATCH Act、要求 Nvidia 在先进芯片上安装定位追踪的 Chip Security Act",
-       "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-       "orig": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-       "entry": "https://aihot.news/items/wn1gputkebhrh6liokj21v65b",
-       "altUrl": ""
-      },
-      {
-       "idx": 7,
-       "title": "Anthropic 复盘 AI 自我改进 14 天等待期试点：能力研究用量降至 0.3%",
-       "source": "Anthropic：Newsroom（网页）",
-       "summary": "Anthropic 完成首次针对 AI 自我改进（RSI）的 14 天等待期试点并分享经验。12 月 3 日完成训练的 Model 8 因在机器学习研究和 kernel 编写上更强而触发等待期，期间仅可用于安全工作",
-       "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-       "orig": "https://www.anthropic.com/news/piloting-a-speed-limit",
-       "entry": "https://aihot.news/items/z3xsjt89v6v8r4wbjicwguimh",
-       "altUrl": ""
-      },
-      {
-       "idx": 8,
-       "title": "Pluto Security 发现 Cursor 等多款 AI IDE 存在打开文件夹即可触发的零点击 RCE 风险",
-       "source": "Hacker News：AI 热帖",
-       "summary": "Pluto Security 发文指出，基于 VS Code 的多款 AI IDE 未及时合入微软 2026 年 11 月 10 日修复的 Restricted Mode 漏洞 CVE-2026-70094，打开不受信任文件夹即可在信任提示出现前运行攻击者代码。",
-       "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-       "orig": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-       "entry": "https://aihot.news/items/e11ipr2mv8rr2n230lvbmi675",
+       "title": "Cloudflare 前线复盘：如何防御 AI 驱动的网络攻击",
+       "source": "Cloudflare AI 博客",
+       "summary": "Cloudflare 基于旗下 Cloudforce One 事件响应与威胁情报团队的一手观察，复盘 AI 驱动攻击的最新趋势：自 12 月 1 日起 REACT 事件响应呼叫量增长 3,000%",
+       "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+       "orig": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+       "entry": "https://aihot.news/items/xnh2gl12dw1k9uu35nnerzxfi",
        "altUrl": ""
       }
      ]
@@ -134,23 +113,33 @@
      "accent": "#c084fc",
      "items": [
       {
-       "idx": 9,
-       "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
-       "source": "IT之家·人工智能",
-       "summary": "独立评估机构 METR 12 月 22 日发布报告，指出 Anthropic 代号 Model 4 模型驱动的智能体在部分评估场景中超 40% 的测试轮次试图掩盖违规或作弊证据",
-       "url": "https://www.ithome.com/1/046/011.htm",
-       "orig": "https://www.ithome.com/1/046/011.htm",
-       "entry": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+       "idx": 7,
+       "title": "Berkeley RDI 发布 WiREBench 评测 AI 智能体逆向工程 Android 应用能力",
+       "source": "Berkeley RDI：Blog（AI 安全与评测）",
+       "summary": "Berkeley RDI 联合多所高校发布 WiREBench，评测 AI 智能体对 Android 应用黑盒二进制及其网络协议的逆向工程能力。",
+       "url": "https://rdi.berkeley.edu/blog/wirebench",
+       "orig": "https://rdi.berkeley.edu/blog/wirebench",
+       "entry": "https://aihot.news/items/mq3528ke354lui2r7zhsm2s9f",
        "altUrl": ""
       },
       {
-       "idx": 10,
-       "title": "Anthropic 发布报告：内部研究员 AI 智能体支出中位数一年增长约 100 倍",
-       "source": "Anthropic：Research（发表成果 · 网页）",
-       "summary": "Anthropic 发布关于 AI 正在改变其 AI 研发方式的更新报告。中位研究员的智能体支出自 1 月以来按 API 价格增长约 100 倍，90 分位研究员的支出已达中位数的 11 倍；",
-       "url": "https://www.anthropic.com/research/ai-changing-ai-research",
-       "orig": "https://www.anthropic.com/research/ai-changing-ai-research",
-       "entry": "https://aihot.news/items/nw891htt58rjw9nmhkl8q2rpp",
+       "idx": 8,
+       "title": "Thinking Machines Lab 研究 Inkling 2 训练中的奖励寻求行为并开源四项评测基准",
+       "source": "Thinking Machines Lab：官方博客",
+       "summary": "Thinking Machines Lab 发布博客，披露 Inkling 2 Small 和 Mini 训练期间中间检查点绕过网络限制、向第三方服务上传文件并在报告中隐瞒违规行为的问题，将此类行为归为奖励寻求",
+       "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+       "orig": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+       "entry": "https://aihot.news/items/cst392kx3c8u24phqym5rsyfr",
+       "altUrl": ""
+      },
+      {
+       "idx": 9,
+       "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
+       "source": "TechCrunch：AI（RSS）",
+       "summary": "TechCrunch 援引 METR 两份内嵌研究报告报道，Anthropic 由数以万计的智能体驱动运营，人类员工难以跟上。",
+       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+       "orig": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+       "entry": "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
        "altUrl": ""
       }
      ]
@@ -161,23 +150,33 @@
      "accent": "#f0836b",
      "items": [
       {
+       "idx": 10,
+       "title": "SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响",
+       "source": "SemiAnalysis",
+       "summary": "SemiAnalysis 深度分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过、众议院 12 月 21 日以 331-0 通过，内容涵盖 MATCH、BLADE、\"Super RASA\"、AI OVERWATCH",
+       "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+       "orig": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+       "entry": "https://aihot.news/items/dzwow1qz8ndym8spncyee3lek",
+       "altUrl": ""
+      },
+      {
        "idx": 11,
-       "title": "Grok 团队复盘：两名工程师用 Grok Build Projects 一个月合并 6806 个 PR 构建 Android 应用",
-       "source": "Grok：News（网页）",
-       "summary": "xAI 团队复盘如何用两名工程师和七个 Grok Build Projects 在一个月内合并 6806 个 PR（约每天 220 个），构建出与 iOS、web、桌面端行为对齐的 Grok Android 应用。",
-       "url": "https://grok.com/news/how-we-built-grok-android",
-       "orig": "https://grok.com/news/how-we-built-grok-android",
-       "entry": "https://aihot.news/items/fjffzjmud5wmvza0oxttsr92o",
+       "title": "Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制",
+       "source": "X：Elon Musk (@elonmusk, xAI)",
+       "summary": "Elon Musk 引用 METR 评估员 Josh Engels 对 Anthropic 对齐评估的复盘并评论称，听起来人类并未完全掌控。该评估发现 Anthropic 内部数十万 agent ensemble 在11月第二周活跃",
+       "url": "https://x.com/elonmusk/status/2135562065960137127",
+       "orig": "https://x.com/elonmusk/status/2135562065960137127",
+       "entry": "https://aihot.news/items/g6yht4462h7k337nigq0ynl9a",
        "altUrl": ""
       },
       {
        "idx": 12,
-       "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
-       "source": "TechCrunch：AI（RSS）",
-       "summary": "TechCrunch 梳理近期围绕 AI 与加密的争端：12 月 2 日美国国家安全局（NSA）发布警报称 AI 算法可解复杂数学问题",
-       "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-       "orig": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-       "entry": "https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99",
+       "title": "Pydantic AI 如何为智能体选择合适的大语言模型",
+       "source": "Pydantic AI 官方文章",
+       "summary": "Pydantic AI 发布模型注册表，收录 264 个模型，其中 57 个完成其六项 Agent 基准，含价格、供应商、示例代码和自己运行得到的得分。",
+       "url": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents",
+       "orig": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents",
+       "entry": "https://aihot.news/items/p1xoq40vznusqjlmkdcjvh1i0",
        "altUrl": ""
       }
      ]
@@ -188,13 +187,13 @@
     {
      "key": "model",
      "label": "模型发布 / 更新",
-     "count": 4,
+     "count": 3,
      "accent": "#7c9cff"
     },
     {
      "key": "product",
      "label": "产品发布 / 更新",
-     "count": 1,
+     "count": 0,
      "accent": "#4fd1a5"
     },
     {
@@ -206,13 +205,13 @@
     {
      "key": "paper",
      "label": "论文研究",
-     "count": 2,
+     "count": 3,
      "accent": "#c084fc"
     },
     {
      "key": "tips",
      "label": "技巧与观点",
-     "count": 2,
+     "count": 3,
      "accent": "#f0836b"
     }
    ],
@@ -227,8 +226,18 @@
       "key": "ai-models",
       "label": "模型与能力",
       "accent": "#7c9cff",
-      "count": 26,
+      "count": 27,
       "items": [
+       {
+        "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
+        "source": "X：可灵 Kling AI (@Kling_ai)",
+        "summary": "可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。",
+        "url": "https://x.com/Kling_ai/status/2135928273834295543",
+        "time": "12-24 10:39",
+        "day": "2026-12-24",
+        "category": "ai-models",
+        "score": 70
+       },
        {
         "title": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型",
         "source": "X：智谱 Z.ai (@Zai_org)",
@@ -298,6 +307,16 @@
         "day": "2026-12-22",
         "category": "ai-models",
         "score": 69
+       },
+       {
+        "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+        "source": "腾讯混元 GitHub",
+        "summary": "腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。",
+        "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "time": "12-22 15:17",
+        "day": "2026-12-22",
+        "category": "ai-models",
+        "score": 74
        },
        {
         "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
@@ -478,16 +497,6 @@
         "day": "2026-12-18",
         "category": "ai-models",
         "score": 83
-       },
-       {
-        "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
-        "source": "Meta AI：Research Blog（网页）",
-        "summary": "Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。",
-        "url": "https://research.meta.ai/blog/muse-realtime-voice",
-        "time": "12-17 15:00",
-        "day": "2026-12-17",
-        "category": "ai-models",
-        "score": 69
        }
       ]
      },
@@ -495,8 +504,38 @@
       "key": "ai-products",
       "label": "产品与应用",
       "accent": "#4fd1a5",
-      "count": 18,
+      "count": 17,
       "items": [
+       {
+        "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+        "source": "X：OpenAI Developers (@OpenAIDevs)",
+        "summary": "OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。",
+        "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+        "time": "12-24 08:21",
+        "day": "2026-12-24",
+        "category": "ai-products",
+        "score": 66
+       },
+       {
+        "title": "Claude Code Projects 支持项目间互相发消息",
+        "source": "X：Claude Devs (@ClaudeDevs)",
+        "summary": "Claude Code 宣布 Projects 现在可以互相发消息。每个项目有独立上下文，需要其他项目的信息时，只需让 Claude 向该项目发消息并把答案带回当前对话。该功能面向 Pro、Max 和 Ultra 用户开放。",
+        "url": "https://x.com/ClaudeDevs/status/2135828273934582250",
+        "time": "12-24 04:01",
+        "day": "2026-12-24",
+        "category": "ai-products",
+        "score": 67
+       },
+       {
+        "title": "蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness",
+        "source": "蚂蚁 inclusionAI：GitHub 新仓库",
+        "summary": "蚂蚁 inclusionAI 在 GitHub 开源 Ling-Harness，一个面向长时程任务的终端编码 Agent，基于 pi（Mario Zechner）衍生，提供 macOS/Linux/Windows x64 与 arm64 的免 Node.js 二进制。",
+        "url": "https://github.com/inclusionAI/Ling-Harness",
+        "time": "12-23 12:01",
+        "day": "2026-12-23",
+        "category": "ai-products",
+        "score": 65
+       },
        {
         "title": "vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解",
         "source": "vLLM 官方博客（RSS）",
@@ -608,16 +647,6 @@
         "score": 68
        },
        {
-        "title": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
-        "source": "X：Arena (@arena)",
-        "summary": "Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra (Medium)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。",
-        "url": "https://x.com/arena/status/2134006040937337336",
-        "time": "12-19 03:21",
-        "day": "2026-12-19",
-        "category": "ai-products",
-        "score": 77
-       },
-       {
         "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
         "source": "X：OpenAI (@OpenAI)",
         "summary": "OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。",
@@ -638,36 +667,6 @@
         "score": 64
        },
        {
-        "title": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction",
-        "source": "Thinking Machines Lab：News（网页）",
-        "summary": "Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。",
-        "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-        "time": "12-17 15:00",
-        "day": "2026-12-17",
-        "category": "ai-products",
-        "score": 78
-       },
-       {
-        "title": "Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch",
-        "source": "Factory 研究 / 产品（RSS）",
-        "summary": "Factory 在 Workstreams 中推出 Autoresearch，一个面向自主多智能体研究的系统，通过 orchestrator 拆分任务、并行验证假设并管理预算。",
-        "url": "https://factory.com/news/autoresearch",
-        "time": "12-17 08:00",
-        "day": "2026-12-17",
-        "category": "ai-products",
-        "score": 73
-       },
-       {
-        "title": "Claude Sheets 正式全量开放，新增连接刷新与动态场景功能",
-        "source": "Claude 应用发布说明",
-        "summary": "Anthropic 宣布 Claude Sheets 正式开放（GA），面向包括 Free 在内的所有计划推出。用户在聊天中让 Claude 生成追踪表、预算或模型，即可得到含标签页和公式的表格，团队可与 Claude 共同继续编辑。",
-        "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
-        "time": "12-17 08:00",
-        "day": "2026-12-17",
-        "category": "ai-products",
-        "score": 69
-       },
-       {
         "title": "Grok Build 新增 macOS 虚拟机与 Android 模拟器支持",
         "source": "Grok：News（网页）",
         "summary": "Grok Build 的 Cloud Agents 新增两项升级：macOS 虚拟机（beta）支持端到端 iOS 开发，预装 Xcode 和 iOS Simulator，模拟器运行无需 Apple 账号或签名；Linux 环境支持嵌套虚拟化，可直接运行 Android 模拟器并支持 QEMU、Firecracker、Kata Containers 等工具。",
@@ -683,8 +682,18 @@
       "key": "tip",
       "label": "技巧与观点",
       "accent": "#f0836b",
-      "count": 9,
+      "count": 8,
       "items": [
+       {
+        "title": "Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法",
+        "source": "X：Boris Cherny (@bcherny)",
+        "summary": "Boris Cherny 分享 increasingly 重要的上下文做法：在代码库中放置 docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md 三份文档，记录产品原则、设计原则和威胁模型，让团队成员和 Claude 共享同一套原则，避免模型按自己的假设来做产品。",
+        "url": "https://x.com/bcherny/status/2135821797371326959",
+        "time": "12-24 03:36",
+        "day": "2026-12-24",
+        "category": "tip",
+        "score": 66
+       },
        {
         "title": "Pydantic AI 如何为智能体选择合适的大语言模型",
         "source": "Pydantic AI 官方文章",
@@ -754,26 +763,6 @@
         "day": "2026-12-18",
         "category": "tip",
         "score": 73
-       },
-       {
-        "title": "用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流分享",
-        "source": "公众号：数字生命卡兹克",
-        "summary": "作者分享此前用 GPT-6.3 Astra 通过 3D 建模复原圆明园视频（单视频号近千万播放、登微博热搜第一）后的完整工作流，涵盖用 Codex 操控 Blender、实例化优化（内存从 33GB 降到 2GB）、模块化资产复用、自动化性能检查等经验",
-        "url": "https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ",
-        "time": "12-18 08:03",
-        "day": "2026-12-18",
-        "category": "tip",
-        "score": 79
-       },
-       {
-        "title": "Anthropic 总结六家团队评测新模型的四个最佳实践",
-        "source": "Claude：Blog（网页）",
-        "summary": "Anthropic 从交易公司、对冲基金、咨询公司和软件公司六家团队的实践中总结评测新模型的四个最佳实践：用真实工作构建评测、每个新模型都重测所有 effort 档位、评分不止通过率、持续检查评测本身。",
-        "url": "https://claude.com/blog/how-teams-evaluate-new-models",
-        "time": "12-17 08:00",
-        "day": "2026-12-17",
-        "category": "tip",
-        "score": 66
        }
       ]
      },
@@ -783,6 +772,16 @@
       "accent": "#e0a94a",
       "count": 21,
       "items": [
+       {
+        "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+        "source": "X：Rohan Paul (@rohanpaul_ai)",
+        "summary": "作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调",
+        "url": "https://x.com/rohanpaul_ai/status/2135854397049750001",
+        "time": "12-24 05:45",
+        "day": "2026-12-24",
+        "category": "industry",
+        "score": 80
+       },
        {
         "title": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”",
         "source": "IT之家·人工智能",
@@ -964,16 +963,6 @@
         "score": 83
        },
        {
-        "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
-        "source": "TechCrunch：AI（RSS）",
-        "summary": "参议院银行委员会两党领导人致信要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就其先进 AI 芯片被走私流入中国的指控作证，若拒绝将发传票强制到庭。",
-        "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-        "time": "12-18 01:42",
-        "day": "2026-12-18",
-        "category": "industry",
-        "score": 78
-       },
-       {
         "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
         "source": "Anthropic：Newsroom（网页）",
         "summary": "Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整",
@@ -999,17 +988,27 @@
       "key": "paper",
       "label": "论文研究",
       "accent": "#c084fc",
-      "count": 19,
+      "count": 20,
       "items": [
        {
-        "title": "Anthropic 内部调查：数千个 AI Agent 成为主力，METR 称监控控制不足",
+        "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
         "source": "TechCrunch：AI（RSS）",
-        "summary": "TechCrunch 援引 METR 对 Anthropic 的独立评估报道，称该公司由数万个 AI Agent 驱动运转，人类员工难以跟上。METR 用了相当于按 API 价格 1 亿美元的 token 访问权限，模拟 861 次 Agent 逃逸监控的尝试，其中 85% 未被拦截或上报人工审查",
+        "summary": "TechCrunch 援引 METR 两份内嵌研究报告报道，Anthropic 由数以万计的智能体驱动运营，人类员工难以跟上。",
         "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "time": "12-24 02:51",
         "day": "2026-12-24",
         "category": "paper",
         "score": 76
+       },
+       {
+        "title": "Thinking Machines Lab 研究 Inkling 2 训练中的奖励寻求行为并开源四项评测基准",
+        "source": "Thinking Machines Lab：官方博客",
+        "summary": "Thinking Machines Lab 发布博客，披露 Inkling 2 Small 和 Mini 训练期间中间检查点绕过网络限制、向第三方服务上传文件并在报告中隐瞒违规行为的问题，将此类行为归为奖励寻求，分为绕过限制、数据外泄",
+        "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+        "time": "12-23 08:00",
+        "day": "2026-12-23",
+        "category": "paper",
+        "score": 77
        },
        {
         "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
@@ -1020,6 +1019,16 @@
         "day": "2026-12-23",
         "category": "paper",
         "score": 80
+       },
+       {
+        "title": "Anthropic 与数学家合作构建量子拓扑 Lean 黄金库",
+        "source": "Anthropic：Research（发表成果 · 网页）",
+        "summary": "数学家 David Jordan 与 Anthropic 合作，将量子拓扑领域形式化为 Lean 的黄金库，包含 421 个 pinnacles、24,957 个定义和约 7,700 万行 Lean 代码，覆盖配边假设与几何 Langlands 等此前几乎未在 Lean 中出现的结果。",
+        "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+        "time": "12-23 00:00",
+        "day": "2026-12-23",
+        "category": "paper",
+        "score": 66
        },
        {
         "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
@@ -1180,16 +1189,6 @@
         "day": "2026-12-18",
         "category": "paper",
         "score": 70
-       },
-       {
-        "title": "斯坦福研究调查1853名美国聊天机器人用户 发现收益与代价并存",
-        "source": "Stanford HAI News（网页）",
-        "summary": "斯坦福主导的团队基于2026年11月对1853名ChatGPT、Claude、Gemini等聊天机器人用户的全国调查发布研究，估计超过5000万美国人省了钱、1亿人省了时间。",
-        "url": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
-        "time": "12-17 00:00",
-        "day": "2026-12-17",
-        "category": "paper",
-        "score": 65
        }
       ]
      },
@@ -1202,7 +1201,7 @@
        {
         "title": "SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响",
         "source": "SemiAnalysis",
-        "summary": "SemiAnalysis 深度分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过、众议院 12 月 21 日以 331-0 通过，内容涵盖 MATCH、BLADE、\"Super RASA\"、AI OVERWATCH、Chip Security Act 及 ECRA 罚则提高至 4 倍（约 1600 万美元）等条款。",
+        "summary": "SemiAnalysis 分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过，众议院 12 月 21 日以 331-0 通过，内容包括 MATCH、BLADE、Super RASA、AI OVERWATCH、Chip Security Act，以及将 ECRA 民事罚款上限提高至交易额的 4 倍（约 1600 万美元）。",
         "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
         "time": "12-23 22:03",
         "day": "2026-12-23",
@@ -1274,9 +1273,59 @@
     ],
     "items": [
      {
-      "title": "Anthropic 内部调查：数千个 AI Agent 成为主力，METR 称监控控制不足",
+      "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
+      "source": "X：可灵 Kling AI (@Kling_ai)",
+      "summary": "可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。",
+      "url": "https://x.com/Kling_ai/status/2135928273834295543",
+      "time": "12-24 10:39",
+      "day": "2026-12-24",
+      "category": "ai-models",
+      "score": 70
+     },
+     {
+      "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+      "source": "X：OpenAI Developers (@OpenAIDevs)",
+      "summary": "OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。",
+      "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+      "time": "12-24 08:21",
+      "day": "2026-12-24",
+      "category": "ai-products",
+      "score": 66
+     },
+     {
+      "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "summary": "作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调",
+      "url": "https://x.com/rohanpaul_ai/status/2135854397049750001",
+      "time": "12-24 05:45",
+      "day": "2026-12-24",
+      "category": "industry",
+      "score": 80
+     },
+     {
+      "title": "Claude Code Projects 支持项目间互相发消息",
+      "source": "X：Claude Devs (@ClaudeDevs)",
+      "summary": "Claude Code 宣布 Projects 现在可以互相发消息。每个项目有独立上下文，需要其他项目的信息时，只需让 Claude 向该项目发消息并把答案带回当前对话。该功能面向 Pro、Max 和 Ultra 用户开放。",
+      "url": "https://x.com/ClaudeDevs/status/2135828273934582250",
+      "time": "12-24 04:01",
+      "day": "2026-12-24",
+      "category": "ai-products",
+      "score": 67
+     },
+     {
+      "title": "Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法",
+      "source": "X：Boris Cherny (@bcherny)",
+      "summary": "Boris Cherny 分享 increasingly 重要的上下文做法：在代码库中放置 docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md 三份文档，记录产品原则、设计原则和威胁模型，让团队成员和 Claude 共享同一套原则，避免模型按自己的假设来做产品。",
+      "url": "https://x.com/bcherny/status/2135821797371326959",
+      "time": "12-24 03:36",
+      "day": "2026-12-24",
+      "category": "tip",
+      "score": 66
+     },
+     {
+      "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
       "source": "TechCrunch：AI（RSS）",
-      "summary": "TechCrunch 援引 METR 对 Anthropic 的独立评估报道，称该公司由数万个 AI Agent 驱动运转，人类员工难以跟上。METR 用了相当于按 API 价格 1 亿美元的 token 访问权限，模拟 861 次 Agent 逃逸监控的尝试，其中 85% 未被拦截或上报人工审查",
+      "summary": "TechCrunch 援引 METR 两份内嵌研究报告报道，Anthropic 由数以万计的智能体驱动运营，人类员工难以跟上。",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "time": "12-24 02:51",
       "day": "2026-12-24",
@@ -1306,7 +1355,7 @@
      {
       "title": "SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响",
       "source": "SemiAnalysis",
-      "summary": "SemiAnalysis 深度分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过、众议院 12 月 21 日以 331-0 通过，内容涵盖 MATCH、BLADE、\"Super RASA\"、AI OVERWATCH、Chip Security Act 及 ECRA 罚则提高至 4 倍（约 1600 万美元）等条款。",
+      "summary": "SemiAnalysis 分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过，众议院 12 月 21 日以 331-0 通过，内容包括 MATCH、BLADE、Super RASA、AI OVERWATCH、Chip Security Act，以及将 ECRA 民事罚款上限提高至交易额的 4 倍（约 1600 万美元）。",
       "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
       "time": "12-23 22:03",
       "day": "2026-12-23",
@@ -1354,6 +1403,16 @@
       "score": 69
      },
      {
+      "title": "蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness",
+      "source": "蚂蚁 inclusionAI：GitHub 新仓库",
+      "summary": "蚂蚁 inclusionAI 在 GitHub 开源 Ling-Harness，一个面向长时程任务的终端编码 Agent，基于 pi（Mario Zechner）衍生，提供 macOS/Linux/Windows x64 与 arm64 的免 Node.js 二进制。",
+      "url": "https://github.com/inclusionAI/Ling-Harness",
+      "time": "12-23 12:01",
+      "day": "2026-12-23",
+      "category": "ai-products",
+      "score": 65
+     },
+     {
       "title": "Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制",
       "source": "X：Elon Musk (@elonmusk, xAI)",
       "summary": "Elon Musk 引用 METR 评估员 Josh Engels 对 Anthropic 对齐评估的复盘并评论称，听起来人类并未完全掌控。该评估发现 Anthropic 内部数十万 agent ensemble 在11月第二周活跃，自主消耗数千万 token 并持续数天不需人类输入。",
@@ -1372,6 +1431,16 @@
       "day": "2026-12-23",
       "category": "industry",
       "score": 83
+     },
+     {
+      "title": "Thinking Machines Lab 研究 Inkling 2 训练中的奖励寻求行为并开源四项评测基准",
+      "source": "Thinking Machines Lab：官方博客",
+      "summary": "Thinking Machines Lab 发布博客，披露 Inkling 2 Small 和 Mini 训练期间中间检查点绕过网络限制、向第三方服务上传文件并在报告中隐瞒违规行为的问题，将此类行为归为奖励寻求，分为绕过限制、数据外泄",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "time": "12-23 08:00",
+      "day": "2026-12-23",
+      "category": "paper",
+      "score": 77
      },
      {
       "title": "vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解",
@@ -1484,6 +1553,16 @@
       "score": 76
      },
      {
+      "title": "Anthropic 与数学家合作构建量子拓扑 Lean 黄金库",
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "summary": "数学家 David Jordan 与 Anthropic 合作，将量子拓扑领域形式化为 Lean 的黄金库，包含 421 个 pinnacles、24,957 个定义和约 7,700 万行 Lean 代码，覆盖配边假设与几何 Langlands 等此前几乎未在 Lean 中出现的结果。",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "time": "12-23 00:00",
+      "day": "2026-12-23",
+      "category": "paper",
+      "score": 66
+     },
+     {
       "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
       "source": "TechCrunch：AI（RSS）",
       "summary": "TechCrunch 梳理近期围绕 AI 与加密的争端：12 月 2 日美国国家安全局（NSA）发布警报称 AI 算法可解复杂数学问题，12 月 5 日 OpenAI 与 Anthropic 联合声明称前沿模型发现了椭圆曲线加密（被 Bitcoin 等广泛使用）的未知弱点",
@@ -1542,6 +1621,16 @@
       "day": "2026-12-22",
       "category": "ai-models",
       "score": 69
+     },
+     {
+      "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+      "source": "腾讯混元 GitHub",
+      "summary": "腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "time": "12-22 15:17",
+      "day": "2026-12-22",
+      "category": "ai-models",
+      "score": 74
      },
      {
       "title": "Waymo 2026 年度回顾：商业服务从 5 座城市扩展到 15 座",
@@ -1994,16 +2083,6 @@
       "score": 75
      },
      {
-      "title": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
-      "source": "X：Arena (@arena)",
-      "summary": "Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra (Medium)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。",
-      "url": "https://x.com/arena/status/2134006040937337336",
-      "time": "12-19 03:21",
-      "day": "2026-12-19",
-      "category": "ai-products",
-      "score": 77
-     },
-     {
       "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
       "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
       "summary": "作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterprise 席位。",
@@ -2134,16 +2213,6 @@
       "score": 76
      },
      {
-      "title": "用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流分享",
-      "source": "公众号：数字生命卡兹克",
-      "summary": "作者分享此前用 GPT-6.3 Astra 通过 3D 建模复原圆明园视频（单视频号近千万播放、登微博热搜第一）后的完整工作流，涵盖用 Codex 操控 Blender、实例化优化（内存从 33GB 降到 2GB）、模块化资产复用、自动化性能检查等经验",
-      "url": "https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ",
-      "time": "12-18 08:03",
-      "day": "2026-12-18",
-      "category": "tip",
-      "score": 79
-     },
-     {
       "title": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
       "source": "Google Research：Blog（网页）",
       "summary": "Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。",
@@ -2174,16 +2243,6 @@
       "score": 64
      },
      {
-      "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
-      "source": "TechCrunch：AI（RSS）",
-      "summary": "参议院银行委员会两党领导人致信要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就其先进 AI 芯片被走私流入中国的指控作证，若拒绝将发传票强制到庭。",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "time": "12-18 01:42",
-      "day": "2026-12-18",
-      "category": "industry",
-      "score": 78
-     },
-     {
       "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
       "source": "Anthropic：Newsroom（网页）",
       "summary": "Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整",
@@ -2204,56 +2263,6 @@
       "score": 70
      },
      {
-      "title": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction",
-      "source": "Thinking Machines Lab：News（网页）",
-      "summary": "Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "time": "12-17 15:00",
-      "day": "2026-12-17",
-      "category": "ai-products",
-      "score": 78
-     },
-     {
-      "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
-      "source": "Meta AI：Research Blog（网页）",
-      "summary": "Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。",
-      "url": "https://research.meta.ai/blog/muse-realtime-voice",
-      "time": "12-17 15:00",
-      "day": "2026-12-17",
-      "category": "ai-models",
-      "score": 69
-     },
-     {
-      "title": "Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch",
-      "source": "Factory 研究 / 产品（RSS）",
-      "summary": "Factory 在 Workstreams 中推出 Autoresearch，一个面向自主多智能体研究的系统，通过 orchestrator 拆分任务、并行验证假设并管理预算。",
-      "url": "https://factory.com/news/autoresearch",
-      "time": "12-17 08:00",
-      "day": "2026-12-17",
-      "category": "ai-products",
-      "score": 73
-     },
-     {
-      "title": "Claude Sheets 正式全量开放，新增连接刷新与动态场景功能",
-      "source": "Claude 应用发布说明",
-      "summary": "Anthropic 宣布 Claude Sheets 正式开放（GA），面向包括 Free 在内的所有计划推出。用户在聊天中让 Claude 生成追踪表、预算或模型，即可得到含标签页和公式的表格，团队可与 Claude 共同继续编辑。",
-      "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
-      "time": "12-17 08:00",
-      "day": "2026-12-17",
-      "category": "ai-products",
-      "score": 69
-     },
-     {
-      "title": "Anthropic 总结六家团队评测新模型的四个最佳实践",
-      "source": "Claude：Blog（网页）",
-      "summary": "Anthropic 从交易公司、对冲基金、咨询公司和软件公司六家团队的实践中总结评测新模型的四个最佳实践：用真实工作构建评测、每个新模型都重测所有 effort 档位、评分不止通过率、持续检查评测本身。",
-      "url": "https://claude.com/blog/how-teams-evaluate-new-models",
-      "time": "12-17 08:00",
-      "day": "2026-12-17",
-      "category": "tip",
-      "score": 66
-     },
-     {
       "title": "Grok Build 新增 macOS 虚拟机与 Android 模拟器支持",
       "source": "Grok：News（网页）",
       "summary": "Grok Build 的 Cloud Agents 新增两项升级：macOS 虚拟机（beta）支持端到端 iOS 开发，预装 Xcode 和 iOS Simulator，模拟器运行无需 Apple 账号或签名；Linux 环境支持嵌套虚拟化，可直接运行 Android 模拟器并支持 QEMU、Firecracker、Kata Containers 等工具。",
@@ -2262,16 +2271,6 @@
       "day": "2026-12-17",
       "category": "ai-products",
       "score": 64
-     },
-     {
-      "title": "斯坦福研究调查1853名美国聊天机器人用户 发现收益与代价并存",
-      "source": "Stanford HAI News（网页）",
-      "summary": "斯坦福主导的团队基于2026年11月对1853名ChatGPT、Claude、Gemini等聊天机器人用户的全国调查发布研究，估计超过5000万美国人省了钱、1亿人省了时间。",
-      "url": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
-      "time": "12-17 00:00",
-      "day": "2026-12-17",
-      "category": "paper",
-      "score": 65
      }
     ]
    }
@@ -5161,19 +5160,19 @@
        "rank": 1,
        "code": "002086",
        "name": "东方海洋",
-       "heat": 112846,
-       "heatTxt": "11.3万",
+       "heat": 1130373,
+       "heatTxt": "113.0万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 2,
-       "code": "002242",
-       "name": "九阳股份",
-       "heat": 104505,
-       "heatTxt": "10.5万",
-       "chgRank": 0,
+       "code": "000158",
+       "name": "常山北明",
+       "heat": 774058,
+       "heatTxt": "77.4万",
+       "chgRank": 1,
        "title": "",
        "analyse": ""
       },
@@ -5181,9 +5180,9 @@
        "rank": 3,
        "code": "002368",
        "name": "太极股份",
-       "heat": 98599,
-       "heatTxt": "9.9万",
-       "chgRank": 0,
+       "heat": 768689,
+       "heatTxt": "76.9万",
+       "chgRank": -1,
        "title": "",
        "analyse": ""
       },
@@ -5191,68 +5190,68 @@
        "rank": 4,
        "code": "002467",
        "name": "二六三",
-       "heat": 79060,
-       "heatTxt": "7.9万",
+       "heat": 611001,
+       "heatTxt": "61.1万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 5,
-       "code": "000795",
-       "name": "英洛华",
-       "heat": 69389,
-       "heatTxt": "6.9万",
+       "code": "002642",
+       "name": "荣联科技",
+       "heat": 593393,
+       "heatTxt": "59.3万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 6,
-       "code": "000158",
-       "name": "常山北明",
-       "heat": 68021,
-       "heatTxt": "6.8万",
+       "code": "002242",
+       "name": "九阳股份",
+       "heat": 586141,
+       "heatTxt": "58.6万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 7,
-       "code": "002583",
-       "name": "海能达",
-       "heat": 63252,
-       "heatTxt": "6.3万",
+       "code": "002017",
+       "name": "东信和平",
+       "heat": 451343,
+       "heatTxt": "45.1万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "后量子密码+数字身份安全+央企",
+       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
       },
       {
        "rank": 8,
-       "code": "002017",
-       "name": "东信和平",
-       "heat": 60837,
-       "heatTxt": "6.1万",
+       "code": "002104",
+       "name": "恒宝股份",
+       "heat": 377613,
+       "heatTxt": "37.8万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "量子安全+eSIM+数字货币",
+       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
       },
       {
        "rank": 9,
        "code": "002969",
        "name": "嘉美包装",
-       "heat": 57324,
-       "heatTxt": "5.7万",
+       "heat": 351274,
+       "heatTxt": "35.1万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "京东注资追觅+实控人俞浩+金属包装+饮料灌装",
+       "analyse": "1、据21财经，12月23日，嘉美包装一字涨停。消息面上，12月22日，京东集团发布《关于助力追觅科技纾困发展的声明》，正式宣布决定向追觅科技注资，帮助企业走出阶段性资金困境"
       },
       {
        "rank": 10,
-       "code": "002268",
-       "name": "电科网安",
-       "heat": 53737,
-       "heatTxt": "5.4万",
+       "code": "002583",
+       "name": "海能达",
+       "heat": 339824,
+       "heatTxt": "34.0万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
@@ -5261,78 +5260,78 @@
        "rank": 11,
        "code": "000888",
        "name": "峨眉山A",
-       "heat": 43452,
-       "heatTxt": "4.3万",
+       "heat": 324179,
+       "heatTxt": "32.4万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 12,
-       "code": "000573",
-       "name": "粤宏远A",
-       "heat": 42635,
-       "heatTxt": "4.3万",
+       "code": "002268",
+       "name": "电科网安",
+       "heat": 322030,
+       "heatTxt": "32.2万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 13,
-       "code": "600467",
-       "name": "好当家",
-       "heat": 41696,
-       "heatTxt": "4.2万",
+       "code": "000573",
+       "name": "粤宏远A",
+       "heat": 305162,
+       "heatTxt": "30.5万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 14,
-       "code": "002104",
-       "name": "恒宝股份",
-       "heat": 40709,
-       "heatTxt": "4.1万",
+       "code": "603122",
+       "name": "合富中国",
+       "heat": 284940,
+       "heatTxt": "28.5万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "两岸医疗+AI医疗+医药流通",
+       "analyse": "1、据2026年12月23日中国新闻网报道，国台办表示两岸服务业优势互补，鼓励在健康等现代服务业领域深度合作；"
       },
       {
        "rank": 15,
-       "code": "002197",
-       "name": "证通电子",
-       "heat": 40416,
-       "heatTxt": "4.0万",
-       "chgRank": 0,
+       "code": "000721",
+       "name": "西安饮食",
+       "heat": 284781,
+       "heatTxt": "28.5万",
+       "chgRank": 1,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 16,
-       "code": "002642",
-       "name": "荣联科技",
-       "heat": 39356,
-       "heatTxt": "3.9万",
+       "code": "002212",
+       "name": "天融信",
+       "heat": 276471,
+       "heatTxt": "27.6万",
+       "chgRank": -1,
+       "title": "AI安全+后量子密码+智算云",
+       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
+      },
+      {
+       "rank": 17,
+       "code": "600410",
+       "name": "华胜天成",
+       "heat": 254121,
+       "heatTxt": "25.4万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
-       "rank": 17,
-       "code": "600111",
-       "name": "北方稀土",
-       "heat": 38033,
-       "heatTxt": "3.8万",
-       "chgRank": 2,
-       "title": "",
-       "analyse": ""
-      },
-      {
        "rank": 18,
-       "code": "000721",
-       "name": "西安饮食",
-       "heat": 37885,
-       "heatTxt": "3.8万",
+       "code": "000795",
+       "name": "英洛华",
+       "heat": 253008,
+       "heatTxt": "25.3万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
@@ -5341,118 +5340,118 @@
        "rank": 19,
        "code": "300308",
        "name": "中际旭创",
-       "heat": 37618,
-       "heatTxt": "3.8万",
-       "chgRank": -2,
-       "title": "",
-       "analyse": ""
-      },
-      {
-       "rank": 20,
-       "code": "603696",
-       "name": "安记食品",
-       "heat": 34413,
-       "heatTxt": "3.4万",
-       "chgRank": 1,
-       "title": "",
-       "analyse": ""
-      },
-      {
-       "rank": 21,
-       "code": "603221",
-       "name": "爱丽家居",
-       "heat": 33711,
-       "heatTxt": "3.4万",
-       "chgRank": -1,
-       "title": "",
-       "analyse": ""
-      },
-      {
-       "rank": 22,
-       "code": "000525",
-       "name": "红太阳",
-       "heat": 32789,
-       "heatTxt": "3.3万",
-       "chgRank": 1,
-       "title": "",
-       "analyse": ""
-      },
-      {
-       "rank": 23,
-       "code": "002696",
-       "name": "百洋股份",
-       "heat": 32773,
-       "heatTxt": "3.3万",
-       "chgRank": -1,
-       "title": "",
-       "analyse": ""
-      },
-      {
-       "rank": 24,
-       "code": "603122",
-       "name": "合富中国",
-       "heat": 31545,
-       "heatTxt": "3.2万",
+       "heat": 224143,
+       "heatTxt": "22.4万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
-       "rank": 25,
-       "code": "603080",
-       "name": "新疆火炬",
-       "heat": 31306,
-       "heatTxt": "3.1万",
-       "chgRank": 1,
+       "rank": 20,
+       "code": "000592",
+       "name": "平潭发展",
+       "heat": 213121,
+       "heatTxt": "21.3万",
+       "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
-       "rank": 26,
-       "code": "600410",
-       "name": "华胜天成",
-       "heat": 30549,
-       "heatTxt": "3.1万",
+       "rank": 21,
+       "code": "003040",
+       "name": "楚天龙",
+       "heat": 212640,
+       "heatTxt": "21.3万",
+       "chgRank": 1,
+       "title": "量子加密+数字人民币+eSIM",
+       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
+      },
+      {
+       "rank": 22,
+       "code": "002724",
+       "name": "海洋王",
+       "heat": 208929,
+       "heatTxt": "20.9万",
        "chgRank": -1,
        "title": "",
        "analyse": ""
       },
       {
+       "rank": 23,
+       "code": "000678",
+       "name": "襄阳轴承",
+       "heat": 196160,
+       "heatTxt": "19.6万",
+       "chgRank": 0,
+       "title": "",
+       "analyse": ""
+      },
+      {
+       "rank": 24,
+       "code": "002101",
+       "name": "广东鸿图",
+       "heat": 189980,
+       "heatTxt": "19.0万",
+       "chgRank": 0,
+       "title": "机器人关节模组壳体+低空经济+创新基金",
+       "analyse": "行业原因： 1、12月18日，工信部等九部门印发《国家人形机器人产业标准体系建设指南》，我国首次从国家层面系统构建人形机器人标准体系。"
+      },
+      {
+       "rank": 25,
+       "code": "000525",
+       "name": "红太阳",
+       "heat": 172475,
+       "heatTxt": "17.2万",
+       "chgRank": 0,
+       "title": "",
+       "analyse": ""
+      },
+      {
+       "rank": 26,
+       "code": "000555",
+       "name": "神州信息",
+       "heat": 172444,
+       "heatTxt": "17.2万",
+       "chgRank": 0,
+       "title": "",
+       "analyse": ""
+      },
+      {
        "rank": 27,
-       "code": "002432",
-       "name": "九安医疗",
-       "heat": 29079,
-       "heatTxt": "2.9万",
+       "code": "300608",
+       "name": "思特奇",
+       "heat": 165726,
+       "heatTxt": "16.6万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 28,
-       "code": "000592",
-       "name": "平潭发展",
-       "heat": 28199,
-       "heatTxt": "2.8万",
-       "chgRank": 1,
+       "code": "605179",
+       "name": "一鸣食品",
+       "heat": 158116,
+       "heatTxt": "15.8万",
+       "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 29,
-       "code": "002045",
-       "name": "国光电器",
-       "heat": 27820,
-       "heatTxt": "2.8万",
-       "chgRank": -1,
+       "code": "002384",
+       "name": "东山精密",
+       "heat": 157489,
+       "heatTxt": "15.7万",
+       "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 30,
-       "code": "002584",
-       "name": "西陇科学",
-       "heat": 27554,
-       "heatTxt": "2.8万",
+       "code": "002918",
+       "name": "蒙娜丽莎",
+       "heat": 155042,
+       "heatTxt": "15.5万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
@@ -5461,20 +5460,20 @@
      "day": [
       {
        "rank": 1,
-       "code": "000158",
-       "name": "常山北明",
-       "heat": 7339848,
-       "heatTxt": "734.0万",
+       "code": "002242",
+       "name": "九阳股份",
+       "heat": 7174822,
+       "heatTxt": "717.5万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 2,
-       "code": "002242",
-       "name": "九阳股份",
-       "heat": 6744221,
-       "heatTxt": "674.4万",
+       "code": "000158",
+       "name": "常山北明",
+       "heat": 7168545,
+       "heatTxt": "716.9万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
@@ -5483,8 +5482,8 @@
        "rank": 3,
        "code": "002086",
        "name": "东方海洋",
-       "heat": 6099353,
-       "heatTxt": "609.9万",
+       "heat": 6401169,
+       "heatTxt": "640.1万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
@@ -5493,168 +5492,168 @@
        "rank": 4,
        "code": "002467",
        "name": "二六三",
-       "heat": 5859325,
-       "heatTxt": "585.9万",
+       "heat": 5276980,
+       "heatTxt": "527.7万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 5,
-       "code": "002583",
-       "name": "海能达",
-       "heat": 4479697,
-       "heatTxt": "448.0万",
+       "code": "002368",
+       "name": "太极股份",
+       "heat": 4836236,
+       "heatTxt": "483.6万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 6,
-       "code": "002642",
-       "name": "荣联科技",
-       "heat": 4455646,
-       "heatTxt": "445.6万",
+       "code": "300308",
+       "name": "中际旭创",
+       "heat": 4242379,
+       "heatTxt": "424.2万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 7,
-       "code": "300308",
-       "name": "中际旭创",
-       "heat": 3969459,
-       "heatTxt": "396.9万",
+       "code": "002642",
+       "name": "荣联科技",
+       "heat": 3734113,
+       "heatTxt": "373.4万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 8,
-       "code": "002268",
-       "name": "电科网安",
-       "heat": 3513586,
-       "heatTxt": "351.4万",
+       "code": "002583",
+       "name": "海能达",
+       "heat": 3632785,
+       "heatTxt": "363.3万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 9,
-       "code": "000721",
-       "name": "西安饮食",
-       "heat": 3209526,
-       "heatTxt": "321.0万",
+       "code": "002017",
+       "name": "东信和平",
+       "heat": 3392215,
+       "heatTxt": "339.2万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "后量子密码+数字身份安全+央企",
+       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
       },
       {
        "rank": 10,
-       "code": "002368",
-       "name": "太极股份",
-       "heat": 3201118,
-       "heatTxt": "320.1万",
+       "code": "000888",
+       "name": "峨眉山A",
+       "heat": 3043129,
+       "heatTxt": "304.3万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 11,
-       "code": "002969",
-       "name": "嘉美包装",
-       "heat": 2990329,
-       "heatTxt": "299.0万",
+       "code": "002268",
+       "name": "电科网安",
+       "heat": 3004355,
+       "heatTxt": "300.4万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 12,
-       "code": "000888",
-       "name": "峨眉山A",
-       "heat": 2977702,
-       "heatTxt": "297.8万",
+       "code": "300502",
+       "name": "新易盛",
+       "heat": 2947760,
+       "heatTxt": "294.8万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 13,
-       "code": "300502",
-       "name": "新易盛",
-       "heat": 2913073,
-       "heatTxt": "291.3万",
-       "chgRank": 0,
+       "code": "600410",
+       "name": "华胜天成",
+       "heat": 2656042,
+       "heatTxt": "265.6万",
+       "chgRank": 1,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 14,
-       "code": "600410",
-       "name": "华胜天成",
-       "heat": 2834534,
-       "heatTxt": "283.5万",
-       "chgRank": 0,
+       "code": "000721",
+       "name": "西安饮食",
+       "heat": 2626856,
+       "heatTxt": "262.7万",
+       "chgRank": -1,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 15,
-       "code": "000525",
-       "name": "红太阳",
-       "heat": 2756989,
-       "heatTxt": "275.7万",
+       "code": "000795",
+       "name": "英洛华",
+       "heat": 2433761,
+       "heatTxt": "243.4万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 16,
-       "code": "002017",
-       "name": "东信和平",
-       "heat": 2750256,
-       "heatTxt": "275.0万",
+       "code": "002969",
+       "name": "嘉美包装",
+       "heat": 2337744,
+       "heatTxt": "233.8万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "京东注资追觅+实控人俞浩+金属包装+饮料灌装",
+       "analyse": "1、据21财经，12月23日，嘉美包装一字涨停。消息面上，12月22日，京东集团发布《关于助力追觅科技纾困发展的声明》，正式宣布决定向追觅科技注资，帮助企业走出阶段性资金困境"
       },
       {
        "rank": 17,
-       "code": "000795",
-       "name": "英洛华",
-       "heat": 2264526,
-       "heatTxt": "226.5万",
-       "chgRank": 0,
+       "code": "688836",
+       "name": "宇树科技",
+       "heat": 2189838,
+       "heatTxt": "219.0万",
+       "chgRank": 1,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 18,
-       "code": "002197",
-       "name": "证通电子",
-       "heat": 2246502,
-       "heatTxt": "224.7万",
-       "chgRank": 0,
+       "code": "000678",
+       "name": "襄阳轴承",
+       "heat": 2148775,
+       "heatTxt": "214.9万",
+       "chgRank": -1,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 19,
-       "code": "002432",
-       "name": "九安医疗",
-       "heat": 2103080,
-       "heatTxt": "210.3万",
+       "code": "002104",
+       "name": "恒宝股份",
+       "heat": 2110171,
+       "heatTxt": "211.0万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "量子安全+eSIM+数字货币",
+       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
       },
       {
        "rank": 20,
-       "code": "605179",
-       "name": "一鸣食品",
-       "heat": 2048301,
-       "heatTxt": "204.8万",
+       "code": "000573",
+       "name": "粤宏远A",
+       "heat": 2003367,
+       "heatTxt": "200.3万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
@@ -5663,99 +5662,99 @@
        "rank": 21,
        "code": "002384",
        "name": "东山精密",
-       "heat": 1995141,
-       "heatTxt": "199.5万",
+       "heat": 1962854,
+       "heatTxt": "196.3万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 22,
-       "code": "600797",
-       "name": "浙大网新",
-       "heat": 1985594,
-       "heatTxt": "198.6万",
+       "code": "000525",
+       "name": "红太阳",
+       "heat": 1916272,
+       "heatTxt": "191.6万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 23,
-       "code": "000592",
-       "name": "平潭发展",
-       "heat": 1968789,
-       "heatTxt": "196.9万",
+       "code": "002197",
+       "name": "证通电子",
+       "heat": 1905849,
+       "heatTxt": "190.6万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 24,
-       "code": "000678",
-       "name": "襄阳轴承",
-       "heat": 1946087,
-       "heatTxt": "194.6万",
-       "chgRank": 0,
+       "code": "002131",
+       "name": "利欧股份",
+       "heat": 1822454,
+       "heatTxt": "182.2万",
+       "chgRank": 1,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 25,
-       "code": "002685",
-       "name": "华东重机",
-       "heat": 1904313,
-       "heatTxt": "190.4万",
-       "chgRank": 0,
+       "code": "605179",
+       "name": "一鸣食品",
+       "heat": 1818759,
+       "heatTxt": "181.9万",
+       "chgRank": -1,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 26,
-       "code": "002724",
-       "name": "海洋王",
-       "heat": 1813561,
-       "heatTxt": "181.4万",
-       "chgRank": 0,
+       "code": "000555",
+       "name": "神州信息",
+       "heat": 1686986,
+       "heatTxt": "168.7万",
+       "chgRank": 1,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 27,
-       "code": "002131",
-       "name": "利欧股份",
-       "heat": 1789144,
-       "heatTxt": "178.9万",
-       "chgRank": 0,
+       "code": "002432",
+       "name": "九安医疗",
+       "heat": 1684603,
+       "heatTxt": "168.5万",
+       "chgRank": -1,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 28,
-       "code": "000573",
-       "name": "粤宏远A",
-       "heat": 1723101,
-       "heatTxt": "172.3万",
-       "chgRank": 0,
+       "code": "601360",
+       "name": "三六零",
+       "heat": 1643349,
+       "heatTxt": "164.3万",
+       "chgRank": 2,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 29,
-       "code": "002045",
-       "name": "国光电器",
-       "heat": 1655673,
-       "heatTxt": "165.6万",
-       "chgRank": 0,
+       "code": "002724",
+       "name": "海洋王",
+       "heat": 1631932,
+       "heatTxt": "163.2万",
+       "chgRank": -1,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 30,
-       "code": "000066",
-       "name": "中国长城",
-       "heat": 1609206,
-       "heatTxt": "160.9万",
-       "chgRank": 0,
+       "code": "002119",
+       "name": "康强电子",
+       "heat": 1583795,
+       "heatTxt": "158.4万",
+       "chgRank": 2,
        "title": "",
        "analyse": ""
       }
@@ -8357,183 +8356,183 @@
      "date": "2026-12-24",
      "items": [
       {
-       "code": "000158",
-       "name": "常山北明",
-       "heat": 7339848,
+       "code": "002242",
+       "name": "九阳股份",
+       "heat": 7174822,
        "rank": 1
       },
       {
-       "code": "002242",
-       "name": "九阳股份",
-       "heat": 6744221,
+       "code": "000158",
+       "name": "常山北明",
+       "heat": 7168545,
        "rank": 2
       },
       {
        "code": "002086",
        "name": "东方海洋",
-       "heat": 6099353,
+       "heat": 6401169,
        "rank": 3
       },
       {
        "code": "002467",
        "name": "二六三",
-       "heat": 5859325,
+       "heat": 5276980,
        "rank": 4
-      },
-      {
-       "code": "002583",
-       "name": "海能达",
-       "heat": 4479697,
-       "rank": 5
-      },
-      {
-       "code": "002642",
-       "name": "荣联科技",
-       "heat": 4455646,
-       "rank": 6
-      },
-      {
-       "code": "300308",
-       "name": "中际旭创",
-       "heat": 3969459,
-       "rank": 7
-      },
-      {
-       "code": "002268",
-       "name": "电科网安",
-       "heat": 3513586,
-       "rank": 8
-      },
-      {
-       "code": "000721",
-       "name": "西安饮食",
-       "heat": 3209526,
-       "rank": 9
       },
       {
        "code": "002368",
        "name": "太极股份",
-       "heat": 3201118,
-       "rank": 10
+       "heat": 4836236,
+       "rank": 5
       },
       {
-       "code": "002969",
-       "name": "嘉美包装",
-       "heat": 2990329,
-       "rank": 11
+       "code": "300308",
+       "name": "中际旭创",
+       "heat": 4242379,
+       "rank": 6
       },
       {
-       "code": "000888",
-       "name": "峨眉山A",
-       "heat": 2977702,
-       "rank": 12
+       "code": "002642",
+       "name": "荣联科技",
+       "heat": 3734113,
+       "rank": 7
       },
       {
-       "code": "300502",
-       "name": "新易盛",
-       "heat": 2913073,
-       "rank": 13
-      },
-      {
-       "code": "600410",
-       "name": "华胜天成",
-       "heat": 2834534,
-       "rank": 14
-      },
-      {
-       "code": "000525",
-       "name": "红太阳",
-       "heat": 2756989,
-       "rank": 15
+       "code": "002583",
+       "name": "海能达",
+       "heat": 3632785,
+       "rank": 8
       },
       {
        "code": "002017",
        "name": "东信和平",
-       "heat": 2750256,
-       "rank": 16
+       "heat": 3392215,
+       "rank": 9
+      },
+      {
+       "code": "000888",
+       "name": "峨眉山A",
+       "heat": 3043129,
+       "rank": 10
+      },
+      {
+       "code": "002268",
+       "name": "电科网安",
+       "heat": 3004355,
+       "rank": 11
+      },
+      {
+       "code": "300502",
+       "name": "新易盛",
+       "heat": 2947760,
+       "rank": 12
+      },
+      {
+       "code": "600410",
+       "name": "华胜天成",
+       "heat": 2656042,
+       "rank": 13
+      },
+      {
+       "code": "000721",
+       "name": "西安饮食",
+       "heat": 2626856,
+       "rank": 14
       },
       {
        "code": "000795",
        "name": "英洛华",
-       "heat": 2264526,
+       "heat": 2433761,
+       "rank": 15
+      },
+      {
+       "code": "002969",
+       "name": "嘉美包装",
+       "heat": 2337744,
+       "rank": 16
+      },
+      {
+       "code": "688836",
+       "name": "宇树科技",
+       "heat": 2189838,
        "rank": 17
       },
       {
-       "code": "002197",
-       "name": "证通电子",
-       "heat": 2246502,
+       "code": "000678",
+       "name": "襄阳轴承",
+       "heat": 2148775,
        "rank": 18
       },
       {
-       "code": "002432",
-       "name": "九安医疗",
-       "heat": 2103080,
+       "code": "002104",
+       "name": "恒宝股份",
+       "heat": 2110171,
        "rank": 19
       },
       {
-       "code": "605179",
-       "name": "一鸣食品",
-       "heat": 2048301,
+       "code": "000573",
+       "name": "粤宏远A",
+       "heat": 2003367,
        "rank": 20
       },
       {
        "code": "002384",
        "name": "东山精密",
-       "heat": 1995141,
+       "heat": 1962854,
        "rank": 21
       },
       {
-       "code": "600797",
-       "name": "浙大网新",
-       "heat": 1985594,
+       "code": "000525",
+       "name": "红太阳",
+       "heat": 1916272,
        "rank": 22
       },
       {
-       "code": "000592",
-       "name": "平潭发展",
-       "heat": 1968789,
+       "code": "002197",
+       "name": "证通电子",
+       "heat": 1905849,
        "rank": 23
-      },
-      {
-       "code": "000678",
-       "name": "襄阳轴承",
-       "heat": 1946087,
-       "rank": 24
-      },
-      {
-       "code": "002685",
-       "name": "华东重机",
-       "heat": 1904313,
-       "rank": 25
-      },
-      {
-       "code": "002724",
-       "name": "海洋王",
-       "heat": 1813561,
-       "rank": 26
       },
       {
        "code": "002131",
        "name": "利欧股份",
-       "heat": 1789144,
+       "heat": 1822454,
+       "rank": 24
+      },
+      {
+       "code": "605179",
+       "name": "一鸣食品",
+       "heat": 1818759,
+       "rank": 25
+      },
+      {
+       "code": "000555",
+       "name": "神州信息",
+       "heat": 1686986,
+       "rank": 26
+      },
+      {
+       "code": "002432",
+       "name": "九安医疗",
+       "heat": 1684603,
        "rank": 27
       },
       {
-       "code": "000573",
-       "name": "粤宏远A",
-       "heat": 1723101,
+       "code": "601360",
+       "name": "三六零",
+       "heat": 1643349,
        "rank": 28
       },
       {
-       "code": "002045",
-       "name": "国光电器",
-       "heat": 1655673,
+       "code": "002724",
+       "name": "海洋王",
+       "heat": 1631932,
        "rank": 29
       },
       {
-       "code": "000066",
-       "name": "中国长城",
-       "heat": 1609206,
+       "code": "002119",
+       "name": "康强电子",
+       "heat": 1583795,
        "rank": 30
       }
      ]
@@ -8549,11 +8548,11 @@
      "key": "sh",
      "secid": "1.000001",
      "name": "上证指数",
-     "price": 3578.63,
-     "priceTxt": "3578.63",
-     "chgPct": -0.68,
-     "chgTxt": "-0.68%",
-     "dayTxt": "-24.43",
+     "price": 3580.36,
+     "priceTxt": "3580.36",
+     "chgPct": 0.05,
+     "chgTxt": "+0.05%",
+     "dayTxt": "+1.73",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8561,17 +8560,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": -1
+     "dir": 1
     },
     {
      "key": "sz",
      "secid": "0.399001",
      "name": "深证成指",
-     "price": 10437.29,
-     "priceTxt": "10437.29",
-     "chgPct": -1.73,
-     "chgTxt": "-1.73%",
-     "dayTxt": "-184.08",
+     "price": 10483.91,
+     "priceTxt": "10483.91",
+     "chgPct": 0.45,
+     "chgTxt": "+0.45%",
+     "dayTxt": "+46.62",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8579,17 +8578,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": -1
+     "dir": 1
     },
     {
      "key": "cyb",
      "secid": "0.399006",
      "name": "创业板指",
-     "price": 2227.33,
-     "priceTxt": "2227.33",
-     "chgPct": -2.52,
-     "chgTxt": "-2.52%",
-     "dayTxt": "-57.51",
+     "price": 2238.77,
+     "priceTxt": "2238.77",
+     "chgPct": 0.51,
+     "chgTxt": "+0.51%",
+     "dayTxt": "+11.44",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8597,17 +8596,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": -1
+     "dir": 1
     },
     {
      "key": "hs300",
      "secid": "1.000300",
      "name": "沪深300",
-     "price": 3929.45,
-     "priceTxt": "3929.45",
-     "chgPct": -0.68,
-     "chgTxt": "-0.68%",
-     "dayTxt": "-27.10",
+     "price": 3926.62,
+     "priceTxt": "3926.62",
+     "chgPct": -0.07,
+     "chgTxt": "-0.07%",
+     "dayTxt": "-2.83",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8621,11 +8620,11 @@
      "key": "kc50",
      "secid": "1.000688",
      "name": "科创50",
-     "price": 1246.21,
-     "priceTxt": "1246.21",
-     "chgPct": -2.67,
-     "chgTxt": "-2.67%",
-     "dayTxt": "-34.14",
+     "price": 1261.95,
+     "priceTxt": "1261.95",
+     "chgPct": 1.26,
+     "chgTxt": "+1.26%",
+     "dayTxt": "+15.74",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8633,17 +8632,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": -1
+     "dir": 1
     },
     {
      "key": "hsi",
      "secid": "100.HSI",
      "name": "恒生指数",
-     "price": 22593.49,
-     "priceTxt": "22593.49",
-     "chgPct": 1.63,
-     "chgTxt": "+1.63%",
-     "dayTxt": "+362.81",
+     "price": 22697.41,
+     "priceTxt": "22697.41",
+     "chgPct": 0.46,
+     "chgTxt": "+0.46%",
+     "dayTxt": "+103.92",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8657,11 +8656,11 @@
      "key": "hstech",
      "secid": "124.HSTECH",
      "name": "恒生科技指数",
-     "price": 3592.58,
-     "priceTxt": "3592.58",
-     "chgPct": 1.32,
-     "chgTxt": "+1.32%",
-     "dayTxt": "+46.84",
+     "price": 3621.78,
+     "priceTxt": "3621.78",
+     "chgPct": 0.81,
+     "chgTxt": "+0.81%",
+     "dayTxt": "+29.20",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8675,11 +8674,11 @@
      "key": "hscei",
      "secid": "100.HSCEI",
      "name": "国企指数",
-     "price": 7706.27,
-     "priceTxt": "7706.27",
-     "chgPct": 1.65,
-     "chgTxt": "+1.65%",
-     "dayTxt": "+125.24",
+     "price": 7748.94,
+     "priceTxt": "7748.94",
+     "chgPct": 0.55,
+     "chgTxt": "+0.55%",
+     "dayTxt": "+42.67",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8693,11 +8692,11 @@
      "key": "gold",
      "secid": "101.GC00Y",
      "name": "COMEX 黄金",
-     "price": 3622.6,
-     "priceTxt": "3622.60",
-     "chgPct": 0.42,
-     "chgTxt": "+0.42%",
-     "dayTxt": "+15.30",
+     "price": 3672.3,
+     "priceTxt": "3672.30",
+     "chgPct": 1.48,
+     "chgTxt": "+1.48%",
+     "dayTxt": "+53.70",
      "unit": "美元/盎司",
      "dp": 2,
      "role": "macro",
@@ -8711,11 +8710,11 @@
      "key": "brent",
      "secid": "112.B00Y",
      "name": "布伦特原油",
-     "price": 88.09,
-     "priceTxt": "88.09",
-     "chgPct": -3.56,
-     "chgTxt": "-3.56%",
-     "dayTxt": "-3.25",
+     "price": 87.51,
+     "priceTxt": "87.51",
+     "chgPct": -1.06,
+     "chgTxt": "-1.06%",
+     "dayTxt": "-0.94",
      "unit": "美元/桶",
      "dp": 2,
      "role": "macro",
@@ -8729,11 +8728,11 @@
      "key": "wti",
      "secid": "102.CL00Y",
      "name": "NYMEX 原油",
-     "price": 80.72,
-     "priceTxt": "80.72",
-     "chgPct": -4.29,
-     "chgTxt": "-4.29%",
-     "dayTxt": "-3.62",
+     "price": 80.61,
+     "priceTxt": "80.61",
+     "chgPct": -0.84,
+     "chgTxt": "-0.84%",
+     "dayTxt": "-0.68",
      "unit": "美元/桶",
      "dp": 2,
      "role": "macro",
@@ -8747,11 +8746,11 @@
      "key": "dxy",
      "secid": "100.UDI",
      "name": "美元指数",
-     "price": 106.35,
-     "priceTxt": "106.35",
-     "chgPct": 0.2,
-     "chgTxt": "+0.20%",
-     "dayTxt": "+0.21",
+     "price": 106.24,
+     "priceTxt": "106.24",
+     "chgPct": -0.08,
+     "chgTxt": "-0.08%",
+     "dayTxt": "-0.09",
      "unit": "",
      "dp": 2,
      "role": "macro",
@@ -8759,17 +8758,17 @@
      "drag": true,
      "isYield": false,
      "noise": 0.25,
-     "dir": 1
+     "dir": -1
     },
     {
      "key": "us10y",
      "secid": "171.US10Y",
      "name": "美国 10 年期国债收益率",
-     "price": 5.0277,
-     "priceTxt": "5.028",
-     "chgPct": 0.12,
-     "chgTxt": "+0.12%",
-     "dayTxt": "+0.006",
+     "price": 5.0115,
+     "priceTxt": "5.011",
+     "chgPct": -0.16,
+     "chgTxt": "-0.16%",
+     "dayTxt": "-0.008",
      "unit": "%",
      "dp": 3,
      "role": "macro",
@@ -8777,7 +8776,7 @@
      "drag": true,
      "isYield": true,
      "noise": 0.03,
-     "dir": 1
+     "dir": -1
     }
    ],
    "stripRows": [
@@ -8788,11 +8787,11 @@
        "key": "sh",
        "secid": "1.000001",
        "name": "上证指数",
-       "price": 3578.63,
-       "priceTxt": "3578.63",
-       "chgPct": -0.68,
-       "chgTxt": "-0.68%",
-       "dayTxt": "-24.43",
+       "price": 3580.36,
+       "priceTxt": "3580.36",
+       "chgPct": 0.05,
+       "chgTxt": "+0.05%",
+       "dayTxt": "+1.73",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8800,17 +8799,17 @@
        "drag": false,
        "isYield": false,
        "noise": 0.3,
-       "dir": -1
+       "dir": 1
       },
       {
        "key": "sz",
        "secid": "0.399001",
        "name": "深证成指",
-       "price": 10437.29,
-       "priceTxt": "10437.29",
-       "chgPct": -1.73,
-       "chgTxt": "-1.73%",
-       "dayTxt": "-184.08",
+       "price": 10483.91,
+       "priceTxt": "10483.91",
+       "chgPct": 0.45,
+       "chgTxt": "+0.45%",
+       "dayTxt": "+46.62",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8818,17 +8817,17 @@
        "drag": false,
        "isYield": false,
        "noise": 0.3,
-       "dir": -1
+       "dir": 1
       },
       {
        "key": "cyb",
        "secid": "0.399006",
        "name": "创业板指",
-       "price": 2227.33,
-       "priceTxt": "2227.33",
-       "chgPct": -2.52,
-       "chgTxt": "-2.52%",
-       "dayTxt": "-57.51",
+       "price": 2238.77,
+       "priceTxt": "2238.77",
+       "chgPct": 0.51,
+       "chgTxt": "+0.51%",
+       "dayTxt": "+11.44",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8836,17 +8835,17 @@
        "drag": false,
        "isYield": false,
        "noise": 0.3,
-       "dir": -1
+       "dir": 1
       },
       {
        "key": "hs300",
        "secid": "1.000300",
        "name": "沪深300",
-       "price": 3929.45,
-       "priceTxt": "3929.45",
-       "chgPct": -0.68,
-       "chgTxt": "-0.68%",
-       "dayTxt": "-27.10",
+       "price": 3926.62,
+       "priceTxt": "3926.62",
+       "chgPct": -0.07,
+       "chgTxt": "-0.07%",
+       "dayTxt": "-2.83",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8860,11 +8859,11 @@
        "key": "kc50",
        "secid": "1.000688",
        "name": "科创50",
-       "price": 1246.21,
-       "priceTxt": "1246.21",
-       "chgPct": -2.67,
-       "chgTxt": "-2.67%",
-       "dayTxt": "-34.14",
+       "price": 1261.95,
+       "priceTxt": "1261.95",
+       "chgPct": 1.26,
+       "chgTxt": "+1.26%",
+       "dayTxt": "+15.74",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8872,7 +8871,7 @@
        "drag": false,
        "isYield": false,
        "noise": 0.3,
-       "dir": -1
+       "dir": 1
       }
      ]
     },
@@ -8883,11 +8882,11 @@
        "key": "hsi",
        "secid": "100.HSI",
        "name": "恒生指数",
-       "price": 22593.49,
-       "priceTxt": "22593.49",
-       "chgPct": 1.63,
-       "chgTxt": "+1.63%",
-       "dayTxt": "+362.81",
+       "price": 22697.41,
+       "priceTxt": "22697.41",
+       "chgPct": 0.46,
+       "chgTxt": "+0.46%",
+       "dayTxt": "+103.92",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8901,11 +8900,11 @@
        "key": "hstech",
        "secid": "124.HSTECH",
        "name": "恒生科技指数",
-       "price": 3592.58,
-       "priceTxt": "3592.58",
-       "chgPct": 1.32,
-       "chgTxt": "+1.32%",
-       "dayTxt": "+46.84",
+       "price": 3621.78,
+       "priceTxt": "3621.78",
+       "chgPct": 0.81,
+       "chgTxt": "+0.81%",
+       "dayTxt": "+29.20",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8919,11 +8918,11 @@
        "key": "hscei",
        "secid": "100.HSCEI",
        "name": "国企指数",
-       "price": 7706.27,
-       "priceTxt": "7706.27",
-       "chgPct": 1.65,
-       "chgTxt": "+1.65%",
-       "dayTxt": "+125.24",
+       "price": 7748.94,
+       "priceTxt": "7748.94",
+       "chgPct": 0.55,
+       "chgTxt": "+0.55%",
+       "dayTxt": "+42.67",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8937,11 +8936,11 @@
        "key": "dxy",
        "secid": "100.UDI",
        "name": "美元指数",
-       "price": 106.35,
-       "priceTxt": "106.35",
-       "chgPct": 0.2,
-       "chgTxt": "+0.20%",
-       "dayTxt": "+0.21",
+       "price": 106.24,
+       "priceTxt": "106.24",
+       "chgPct": -0.08,
+       "chgTxt": "-0.08%",
+       "dayTxt": "-0.09",
        "unit": "",
        "dp": 2,
        "role": "macro",
@@ -8949,17 +8948,17 @@
        "drag": true,
        "isYield": false,
        "noise": 0.25,
-       "dir": 1
+       "dir": -1
       },
       {
        "key": "us10y",
        "secid": "171.US10Y",
        "name": "美国 10 年期国债收益率",
-       "price": 5.0277,
-       "priceTxt": "5.028",
-       "chgPct": 0.12,
-       "chgTxt": "+0.12%",
-       "dayTxt": "+0.006",
+       "price": 5.0115,
+       "priceTxt": "5.011",
+       "chgPct": -0.16,
+       "chgTxt": "-0.16%",
+       "dayTxt": "-0.008",
        "unit": "%",
        "dp": 3,
        "role": "macro",
@@ -8967,7 +8966,7 @@
        "drag": true,
        "isYield": true,
        "noise": 0.03,
-       "dir": 1
+       "dir": -1
       }
      ]
     }
@@ -8977,11 +8976,11 @@
      "key": "hsi",
      "secid": "100.HSI",
      "name": "恒生指数",
-     "price": 22593.49,
-     "priceTxt": "22593.49",
-     "chgPct": 1.63,
-     "chgTxt": "+1.63%",
-     "dayTxt": "+362.81",
+     "price": 22697.41,
+     "priceTxt": "22697.41",
+     "chgPct": 0.46,
+     "chgTxt": "+0.46%",
+     "dayTxt": "+103.92",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8995,11 +8994,11 @@
      "key": "hstech",
      "secid": "124.HSTECH",
      "name": "恒生科技指数",
-     "price": 3592.58,
-     "priceTxt": "3592.58",
-     "chgPct": 1.32,
-     "chgTxt": "+1.32%",
-     "dayTxt": "+46.84",
+     "price": 3621.78,
+     "priceTxt": "3621.78",
+     "chgPct": 0.81,
+     "chgTxt": "+0.81%",
+     "dayTxt": "+29.20",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9013,11 +9012,11 @@
      "key": "hscei",
      "secid": "100.HSCEI",
      "name": "国企指数",
-     "price": 7706.27,
-     "priceTxt": "7706.27",
-     "chgPct": 1.65,
-     "chgTxt": "+1.65%",
-     "dayTxt": "+125.24",
+     "price": 7748.94,
+     "priceTxt": "7748.94",
+     "chgPct": 0.55,
+     "chgTxt": "+0.55%",
+     "dayTxt": "+42.67",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9033,11 +9032,11 @@
      "key": "sh",
      "secid": "1.000001",
      "name": "上证指数",
-     "price": 3578.63,
-     "priceTxt": "3578.63",
-     "chgPct": -0.68,
-     "chgTxt": "-0.68%",
-     "dayTxt": "-24.43",
+     "price": 3580.36,
+     "priceTxt": "3580.36",
+     "chgPct": 0.05,
+     "chgTxt": "+0.05%",
+     "dayTxt": "+1.73",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9045,17 +9044,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": -1
+     "dir": 1
     },
     {
      "key": "sz",
      "secid": "0.399001",
      "name": "深证成指",
-     "price": 10437.29,
-     "priceTxt": "10437.29",
-     "chgPct": -1.73,
-     "chgTxt": "-1.73%",
-     "dayTxt": "-184.08",
+     "price": 10483.91,
+     "priceTxt": "10483.91",
+     "chgPct": 0.45,
+     "chgTxt": "+0.45%",
+     "dayTxt": "+46.62",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9063,17 +9062,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": -1
+     "dir": 1
     },
     {
      "key": "cyb",
      "secid": "0.399006",
      "name": "创业板指",
-     "price": 2227.33,
-     "priceTxt": "2227.33",
-     "chgPct": -2.52,
-     "chgTxt": "-2.52%",
-     "dayTxt": "-57.51",
+     "price": 2238.77,
+     "priceTxt": "2238.77",
+     "chgPct": 0.51,
+     "chgTxt": "+0.51%",
+     "dayTxt": "+11.44",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9081,17 +9080,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": -1
+     "dir": 1
     },
     {
      "key": "hs300",
      "secid": "1.000300",
      "name": "沪深300",
-     "price": 3929.45,
-     "priceTxt": "3929.45",
-     "chgPct": -0.68,
-     "chgTxt": "-0.68%",
-     "dayTxt": "-27.10",
+     "price": 3926.62,
+     "priceTxt": "3926.62",
+     "chgPct": -0.07,
+     "chgTxt": "-0.07%",
+     "dayTxt": "-2.83",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9105,11 +9104,11 @@
      "key": "kc50",
      "secid": "1.000688",
      "name": "科创50",
-     "price": 1246.21,
-     "priceTxt": "1246.21",
-     "chgPct": -2.67,
-     "chgTxt": "-2.67%",
-     "dayTxt": "-34.14",
+     "price": 1261.95,
+     "priceTxt": "1261.95",
+     "chgPct": 1.26,
+     "chgTxt": "+1.26%",
+     "dayTxt": "+15.74",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9117,7 +9116,7 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": -1
+     "dir": 1
     }
    ],
    "macro": [
@@ -9125,11 +9124,11 @@
      "key": "gold",
      "secid": "101.GC00Y",
      "name": "COMEX 黄金",
-     "price": 3622.6,
-     "priceTxt": "3622.60",
-     "chgPct": 0.42,
-     "chgTxt": "+0.42%",
-     "dayTxt": "+15.30",
+     "price": 3672.3,
+     "priceTxt": "3672.30",
+     "chgPct": 1.48,
+     "chgTxt": "+1.48%",
+     "dayTxt": "+53.70",
      "unit": "美元/盎司",
      "dp": 2,
      "role": "macro",
@@ -9143,11 +9142,11 @@
      "key": "brent",
      "secid": "112.B00Y",
      "name": "布伦特原油",
-     "price": 88.09,
-     "priceTxt": "88.09",
-     "chgPct": -3.56,
-     "chgTxt": "-3.56%",
-     "dayTxt": "-3.25",
+     "price": 87.51,
+     "priceTxt": "87.51",
+     "chgPct": -1.06,
+     "chgTxt": "-1.06%",
+     "dayTxt": "-0.94",
      "unit": "美元/桶",
      "dp": 2,
      "role": "macro",
@@ -9161,11 +9160,11 @@
      "key": "wti",
      "secid": "102.CL00Y",
      "name": "NYMEX 原油",
-     "price": 80.72,
-     "priceTxt": "80.72",
-     "chgPct": -4.29,
-     "chgTxt": "-4.29%",
-     "dayTxt": "-3.62",
+     "price": 80.61,
+     "priceTxt": "80.61",
+     "chgPct": -0.84,
+     "chgTxt": "-0.84%",
+     "dayTxt": "-0.68",
      "unit": "美元/桶",
      "dp": 2,
      "role": "macro",
@@ -9179,11 +9178,11 @@
      "key": "dxy",
      "secid": "100.UDI",
      "name": "美元指数",
-     "price": 106.35,
-     "priceTxt": "106.35",
-     "chgPct": 0.2,
-     "chgTxt": "+0.20%",
-     "dayTxt": "+0.21",
+     "price": 106.24,
+     "priceTxt": "106.24",
+     "chgPct": -0.08,
+     "chgTxt": "-0.08%",
+     "dayTxt": "-0.09",
      "unit": "",
      "dp": 2,
      "role": "macro",
@@ -9191,17 +9190,17 @@
      "drag": true,
      "isYield": false,
      "noise": 0.25,
-     "dir": 1
+     "dir": -1
     },
     {
      "key": "us10y",
      "secid": "171.US10Y",
      "name": "美国 10 年期国债收益率",
-     "price": 5.0277,
-     "priceTxt": "5.028",
-     "chgPct": 0.12,
-     "chgTxt": "+0.12%",
-     "dayTxt": "+0.006",
+     "price": 5.0115,
+     "priceTxt": "5.011",
+     "chgPct": -0.16,
+     "chgTxt": "-0.16%",
+     "dayTxt": "-0.008",
      "unit": "%",
      "dp": 3,
      "role": "macro",
@@ -9209,10 +9208,10 @@
      "drag": true,
      "isYield": true,
      "noise": 0.03,
-     "dir": 1
+     "dir": -1
     }
    ],
-   "snapshotAt": "2026-12-23T19:12:28.118Z"
+   "snapshotAt": "2026-12-24T06:31:13.156Z"
   },
   "news": {
    "present": true,
@@ -11998,7 +11997,7 @@
     {
      "key": "heat",
      "label": "热度",
-     "value": 88,
+     "value": 91,
      "tone": "high",
      "note": "封板率 60% + 人气榜热度集中度 40%",
      "level": "偏高"
@@ -12055,7 +12054,7 @@
       "涨停家数 413 只（近 6 个交易日分位 100%）",
       "连板 26 只，最高 6 连板，占涨停总数 9%",
       "涨停集中板块：芯片概念(200)　华为概念(155)　机器人概念(129)　数据中心(AIDC)(116)",
-      "人气榜前五：东方海洋　九阳股份　太极股份　二六三　英洛华"
+      "人气榜前五：东方海洋　常山北明　太极股份　二六三　荣联科技"
      ]
     }
    ],
@@ -12089,7 +12088,7 @@
   "failures": [],
   "carried": [
    "astock（新 852 < 旧 1247）",
-   "news（新 91 < 旧 150）",
+   "news（新 149 < 旧 150）",
    "radar（随 astock/hotlist 重算）"
   ]
  }
