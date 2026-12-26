@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-24T06:29:26.104Z",
- "builtAtBj": "2026-12-24 14:29",
+ "builtAt": "2026-12-26T17:46:25.631Z",
+ "builtAtBj": "2026-12-27 01:46",
  "ctx": {
-  "today": "2026-12-24",
-  "tradeDate": "2026-12-23",
+  "today": "2026-12-27",
+  "tradeDate": "2026-12-25",
   "baselineDates": [
-   "2026-12-15",
-   "2026-12-16",
    "2026-12-17",
    "2026-12-18",
    "2026-12-21",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24"
   ]
  },
  "tabs": {
@@ -226,7 +226,7 @@
       "key": "ai-models",
       "label": "模型与能力",
       "accent": "#7c9cff",
-      "count": 27,
+      "count": 26,
       "items": [
        {
         "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
@@ -469,16 +469,6 @@
         "score": 74
        },
        {
-        "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-        "source": "Google Blog：AI（RSS）",
-        "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "time": "12-19 00:00",
-        "day": "2026-12-19",
-        "category": "ai-models",
-        "score": 85
-       },
-       {
         "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
         "source": "OpenAI 官网动态",
         "summary": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
@@ -537,9 +527,9 @@
         "score": 65
        },
        {
-        "title": "vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解",
+        "title": "vLLM 实现对 GLM-5.4 的 Day-0 支持，覆盖 754B MoE 与 1M 上下文",
         "source": "vLLM 官方博客（RSS）",
-        "summary": "vLLM 宣布 Day-0 支持 Z.ai 新发布的多模态 MoE 模型 GLM-5.4，总参数 754B、每 token 激活约 32B，上下文 1M token。",
+        "summary": "vLLM 官方宣布 Day-0 支持 Z.ai 的多模态 MoE 模型 GLM-5.4，该模型总参数 754B、每 token 激活约 32B、上下文 1M，解码器中段 28 层循环执行两次，每 token 实际经过 106 层计算。",
         "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
         "time": "12-23 08:00",
         "day": "2026-12-23",
@@ -682,8 +672,18 @@
       "key": "tip",
       "label": "技巧与观点",
       "accent": "#f0836b",
-      "count": 8,
+      "count": 9,
       "items": [
+       {
+        "title": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布",
+        "source": "Pydantic AI 官方文章",
+        "summary": "Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。",
+        "url": "https://pydantic.dev/articles/ai-agent-quality-gates",
+        "time": "12-24 17:00",
+        "day": "2026-12-24",
+        "category": "tip",
+        "score": 71
+       },
        {
         "title": "Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法",
         "source": "X：Boris Cherny (@bcherny)",
@@ -770,8 +770,28 @@
       "key": "industry",
       "label": "行业动态",
       "accent": "#e0a94a",
-      "count": 21,
+      "count": 23,
       "items": [
+       {
+        "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+        "source": "IT之家·人工智能",
+        "summary": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
+        "url": "https://www.ithome.com/1/047/138.htm",
+        "time": "12-24 18:44",
+        "day": "2026-12-24",
+        "category": "industry",
+        "score": 80
+       },
+       {
+        "title": "OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练",
+        "source": "Latent Space（RSS）",
+        "summary": "Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。",
+        "url": "https://latent.space/p/ainews-agent-oversight/",
+        "time": "12-24 16:09",
+        "day": "2026-12-24",
+        "category": "industry",
+        "score": 76
+       },
        {
         "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
         "source": "X：Rohan Paul (@rohanpaul_ai)",
@@ -988,7 +1008,7 @@
       "key": "paper",
       "label": "论文研究",
       "accent": "#c084fc",
-      "count": 20,
+      "count": 18,
       "items": [
        {
         "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
@@ -1141,16 +1161,6 @@
         "score": 63
        },
        {
-        "title": "OpenAI 发布 GPT-Live-1.2 系统卡，评其生物化学能力为 High",
-        "source": "OpenAI：部署安全与系统卡（网页）",
-        "summary": "OpenAI 发布 GPT-Live-1.2 与 GPT-Live-1.2 Quip 系统卡，将 GPT-Live-1.2 前端模型在 Preparedness Framework 下评为生物化学能力 High，网络安全与 AI 自我改进为 below High。",
-        "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
-        "time": "12-18 15:00",
-        "day": "2026-12-18",
-        "category": "paper",
-        "score": 67
-       },
-       {
         "title": "Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现",
         "source": "Thinking Machines Lab：News（网页）",
         "summary": "Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。",
@@ -1159,16 +1169,6 @@
         "day": "2026-12-18",
         "category": "paper",
         "score": 60
-       },
-       {
-        "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
-        "source": "X：Rohan Paul (@rohanpaul_ai)",
-        "summary": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。",
-        "url": "https://x.com/rohanpaul_ai/status/2133782186000310464",
-        "time": "12-18 12:31",
-        "day": "2026-12-18",
-        "category": "paper",
-        "score": 76
        },
        {
         "title": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
@@ -1272,6 +1272,36 @@
      }
     ],
     "items": [
+     {
+      "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+      "source": "IT之家·人工智能",
+      "summary": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
+      "url": "https://www.ithome.com/1/047/138.htm",
+      "time": "12-24 18:44",
+      "day": "2026-12-24",
+      "category": "industry",
+      "score": 80
+     },
+     {
+      "title": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布",
+      "source": "Pydantic AI 官方文章",
+      "summary": "Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。",
+      "url": "https://pydantic.dev/articles/ai-agent-quality-gates",
+      "time": "12-24 17:00",
+      "day": "2026-12-24",
+      "category": "tip",
+      "score": 71
+     },
+     {
+      "title": "OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练",
+      "source": "Latent Space（RSS）",
+      "summary": "Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "time": "12-24 16:09",
+      "day": "2026-12-24",
+      "category": "industry",
+      "score": 76
+     },
      {
       "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
       "source": "X：可灵 Kling AI (@Kling_ai)",
@@ -1443,9 +1473,9 @@
       "score": 77
      },
      {
-      "title": "vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解",
+      "title": "vLLM 实现对 GLM-5.4 的 Day-0 支持，覆盖 754B MoE 与 1M 上下文",
       "source": "vLLM 官方博客（RSS）",
-      "summary": "vLLM 宣布 Day-0 支持 Z.ai 新发布的多模态 MoE 模型 GLM-5.4，总参数 754B、每 token 激活约 32B，上下文 1M token。",
+      "summary": "vLLM 官方宣布 Day-0 支持 Z.ai 的多模态 MoE 模型 GLM-5.4，该模型总参数 754B、每 token 激活约 32B、上下文 1M，解码器中段 28 层循环执行两次，每 token 实际经过 106 层计算。",
       "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
       "time": "12-23 08:00",
       "day": "2026-12-23",
@@ -2123,16 +2153,6 @@
       "score": 75
      },
      {
-      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-      "source": "Google Blog：AI（RSS）",
-      "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "time": "12-19 00:00",
-      "day": "2026-12-19",
-      "category": "ai-models",
-      "score": 85
-     },
-     {
       "title": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为",
       "source": "METR：Notes（网页）",
       "summary": "METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time Horizon 1.1 的 39 个任务上的 reward hacking 尝试，回答检测测量、行为形态、频率、发生条件和跨场景预测五个问题。",
@@ -2183,16 +2203,6 @@
       "score": 83
      },
      {
-      "title": "OpenAI 发布 GPT-Live-1.2 系统卡，评其生物化学能力为 High",
-      "source": "OpenAI：部署安全与系统卡（网页）",
-      "summary": "OpenAI 发布 GPT-Live-1.2 与 GPT-Live-1.2 Quip 系统卡，将 GPT-Live-1.2 前端模型在 Preparedness Framework 下评为生物化学能力 High，网络安全与 AI 自我改进为 below High。",
-      "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
-      "time": "12-18 15:00",
-      "day": "2026-12-18",
-      "category": "paper",
-      "score": 67
-     },
-     {
       "title": "Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现",
       "source": "Thinking Machines Lab：News（网页）",
       "summary": "Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。",
@@ -2201,16 +2211,6 @@
       "day": "2026-12-18",
       "category": "paper",
       "score": 60
-     },
-     {
-      "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "summary": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。",
-      "url": "https://x.com/rohanpaul_ai/status/2133782186000310464",
-      "time": "12-18 12:31",
-      "day": "2026-12-18",
-      "category": "paper",
-      "score": 76
      },
      {
       "title": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
@@ -5148,7 +5148,7 @@
   },
   "hotlist": {
    "present": true,
-   "dataDate": "2026-12-24",
+   "dataDate": "2026-12-27",
    "sourceLabel": "同花顺人气榜",
    "segments": {
     "astock": {
@@ -5158,1165 +5158,610 @@
      "hour": [
       {
        "rank": 1,
-       "code": "002086",
-       "name": "东方海洋",
-       "heat": 1130373,
-       "heatTxt": "113.0万",
+       "code": "002104",
+       "name": "恒宝股份",
+       "heat": 72478,
+       "heatTxt": "7.2万",
+       "chgRank": 0,
+       "title": "抗量子密码+量子安全+数字人民币+eSIM",
+       "analyse": "1、据2026年12月24日股票交易异常波动公告，公司关注到近期市场对“数字人民币”“抗量子密码”概念关注度较高，围绕“抗量子密码”领域进行了相关布局和技术预研"
+      },
+      {
+       "rank": 2,
+       "code": "002045",
+       "name": "国光电器",
+       "heat": 68140,
+       "heatTxt": "6.8万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
-       "rank": 2,
-       "code": "000158",
-       "name": "常山北明",
-       "heat": 774058,
-       "heatTxt": "77.4万",
-       "chgRank": 1,
-       "title": "",
-       "analyse": ""
-      },
-      {
        "rank": 3,
-       "code": "002368",
-       "name": "太极股份",
-       "heat": 768689,
-       "heatTxt": "76.9万",
-       "chgRank": -1,
+       "code": "002086",
+       "name": "东方海洋",
+       "heat": 64957,
+       "heatTxt": "6.5万",
+       "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 4,
-       "code": "002467",
-       "name": "二六三",
-       "heat": 611001,
-       "heatTxt": "61.1万",
+       "code": "002268",
+       "name": "电科网安",
+       "heat": 64375,
+       "heatTxt": "6.4万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 5,
-       "code": "002642",
-       "name": "荣联科技",
-       "heat": 593393,
-       "heatTxt": "59.3万",
+       "code": "002212",
+       "name": "天融信",
+       "heat": 57892,
+       "heatTxt": "5.8万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "AI安全+网络安全+智算云",
+       "analyse": "1、据2026年12月24日投资者关系活动记录表，公司已构建“用AI+护AI”全栈产品矩阵，AI赋能安全与AI安全防护两大方向产品覆盖政府、金融、电信等行业，自研“天问大模型”已通过双备案。"
       },
       {
        "rank": 6,
        "code": "002242",
        "name": "九阳股份",
-       "heat": 586141,
-       "heatTxt": "58.6万",
+       "heat": 56292,
+       "heatTxt": "5.6万",
+       "chgRank": 0,
+       "title": "估值显著高于同业+龙虎榜净卖出+年内累计涨幅较大",
+       "analyse": "1、据2026年11月26日公告，截至2026年11月24日，公司滚动市盈率404.9、静态市盈率227.32、市净率8.3，显著高于同行业可比上市公司平均水平。"
+      },
+      {
+       "rank": 7,
+       "code": "000888",
+       "name": "峨眉山A",
+       "heat": 53099,
+       "heatTxt": "5.3万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
-       "rank": 7,
-       "code": "002017",
-       "name": "东信和平",
-       "heat": 451343,
-       "heatTxt": "45.1万",
-       "chgRank": 0,
-       "title": "后量子密码+数字身份安全+央企",
-       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
-      },
-      {
        "rank": 8,
-       "code": "002104",
-       "name": "恒宝股份",
-       "heat": 377613,
-       "heatTxt": "37.8万",
+       "code": "603232",
+       "name": "格尔软件",
+       "heat": 50025,
+       "heatTxt": "5.0万",
        "chgRank": 0,
-       "title": "量子安全+eSIM+数字货币",
-       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
+       "title": "抗量子密码+AI安全+网络安全",
+       "analyse": "1、据2026年12月22日股票交易风险提示公告，公司抗量子密码相关业务正处于市场推广初期，其收入占比极小，对公司营业收入及利润贡献极其有限"
       },
       {
        "rank": 9,
-       "code": "002969",
-       "name": "嘉美包装",
-       "heat": 351274,
-       "heatTxt": "35.1万",
+       "code": "002439",
+       "name": "启明星辰",
+       "heat": 46889,
+       "heatTxt": "4.7万",
        "chgRank": 0,
-       "title": "京东注资追觅+实控人俞浩+金属包装+饮料灌装",
-       "analyse": "1、据21财经，12月23日，嘉美包装一字涨停。消息面上，12月22日，京东集团发布《关于助力追觅科技纾困发展的声明》，正式宣布决定向追觅科技注资，帮助企业走出阶段性资金困境"
+       "title": "AI安全+数据安全+前三季度扭亏",
+       "analyse": "1、据2026年12月2日官微，公司E-AIDR通过中国信通院首批智能体行为安全护栏能力评估，获评最高等级卓越级；"
       },
       {
        "rank": 10,
-       "code": "002583",
-       "name": "海能达",
-       "heat": 339824,
-       "heatTxt": "34.0万",
+       "code": "002467",
+       "name": "二六三",
+       "heat": 46733,
+       "heatTxt": "4.7万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 11,
-       "code": "000888",
-       "name": "峨眉山A",
-       "heat": 324179,
-       "heatTxt": "32.4万",
+       "code": "000158",
+       "name": "常山北明",
+       "heat": 38920,
+       "heatTxt": "3.9万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "此前涨幅较大+算力业务+软件业务",
+       "analyse": "1、据同花顺iFinD数据，常山北明此前20个交易日累计上涨32.78%，此前5个交易日累计上涨0.16%。 2、据2026年12月18日股票交易异常波动公告，公司确认不存在应披露而未披露的重大事项"
       },
       {
        "rank": 12,
-       "code": "002268",
-       "name": "电科网安",
-       "heat": 322030,
-       "heatTxt": "32.2万",
+       "code": "002101",
+       "name": "广东鸿图",
+       "heat": 35579,
+       "heatTxt": "3.6万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "机器人关节模组壳体+低空经济+创新基金",
+       "analyse": "1、据2026年6月5日互动易，公司依托轻量化铝、镁合金精密成形技术优势，面向机器人关节模组壳体、外壳等精密结构件，持续为客户提供同步工程和产品制造服务。"
       },
       {
        "rank": 13,
-       "code": "000573",
-       "name": "粤宏远A",
-       "heat": 305162,
-       "heatTxt": "30.5万",
+       "code": "000795",
+       "name": "英洛华",
+       "heat": 34815,
+       "heatTxt": "3.5万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 14,
-       "code": "603122",
-       "name": "合富中国",
-       "heat": 284940,
-       "heatTxt": "28.5万",
+       "code": "002017",
+       "name": "东信和平",
+       "heat": 32015,
+       "heatTxt": "3.2万",
        "chgRank": 0,
-       "title": "两岸医疗+AI医疗+医药流通",
-       "analyse": "1、据2026年12月23日中国新闻网报道，国台办表示两岸服务业优势互补，鼓励在健康等现代服务业领域深度合作；"
+       "title": "",
+       "analyse": ""
       },
       {
        "rank": 15,
-       "code": "000721",
-       "name": "西安饮食",
-       "heat": 284781,
-       "heatTxt": "28.5万",
-       "chgRank": 1,
-       "title": "",
-       "analyse": ""
+       "code": "600120",
+       "name": "浙江东方",
+       "heat": 30863,
+       "heatTxt": "3.1万",
+       "chgRank": 0,
+       "title": "量子科技+金融控股+浙江国资",
+       "analyse": "1、据2026年12月25日上海证券报报道，量子科技产业化提速，抗量子安全迎来新机遇，公司下属浙江神州量子通信技术有限公司致力于量子保密通信干线的建设和运营。"
       },
       {
        "rank": 16,
-       "code": "002212",
-       "name": "天融信",
-       "heat": 276471,
-       "heatTxt": "27.6万",
-       "chgRank": -1,
-       "title": "AI安全+后量子密码+智算云",
-       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
+       "code": "002368",
+       "name": "太极股份",
+       "heat": 28833,
+       "heatTxt": "2.9万",
+       "chgRank": 0,
+       "title": "",
+       "analyse": ""
       },
       {
        "rank": 17,
-       "code": "600410",
-       "name": "华胜天成",
-       "heat": 254121,
-       "heatTxt": "25.4万",
+       "code": "002235",
+       "name": "安妮股份",
+       "heat": 28440,
+       "heatTxt": "2.8万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "彩票印制+数据确权+防伪溯源+控制权变更",
+       "analyse": "1、据2025年年报及2026年5月15日投资者关系活动记录表，公司为国家彩票中心提供产品制造供应与服务，在福利彩票印制方面常年占据较高市场份额"
       },
       {
        "rank": 18,
-       "code": "000795",
-       "name": "英洛华",
-       "heat": 253008,
-       "heatTxt": "25.3万",
+       "code": "603906",
+       "name": "龙蟠科技",
+       "heat": 27782,
+       "heatTxt": "2.8万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "磷酸铁锂+宁德时代产业链+固态电池材料",
+       "analyse": "1、据2026年12月21日龙蟠科技官微，公司旗下锂源科技荣获宁德时代2026“海外拓域奖”，印尼锂源基地3万吨磷酸铁锂项目已实现满产运行，规划12万吨项目已正式开工建设"
       },
       {
        "rank": 19,
-       "code": "300308",
-       "name": "中际旭创",
-       "heat": 224143,
-       "heatTxt": "22.4万",
+       "code": "002889",
+       "name": "东方嘉盛",
+       "heat": 27403,
+       "heatTxt": "2.7万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "光刻机保税维修+半导体供应链+智慧仓",
+       "analyse": "1、据2026年10月14日互动易，公司围绕半导体设备厂商在华售后市场及华南片区集成电路制造企业，提供保税寄售维修、备件管理、VMI仓储及快速响应等一体化供应链服务。"
       },
       {
        "rank": 20,
-       "code": "000592",
-       "name": "平潭发展",
-       "heat": 213121,
-       "heatTxt": "21.3万",
+       "code": "000721",
+       "name": "西安饮食",
+       "heat": 26957,
+       "heatTxt": "2.7万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 21,
-       "code": "003040",
-       "name": "楚天龙",
-       "heat": 212640,
-       "heatTxt": "21.3万",
-       "chgRank": 1,
-       "title": "量子加密+数字人民币+eSIM",
-       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
+       "code": "300308",
+       "name": "中际旭创",
+       "heat": 25283,
+       "heatTxt": "2.5万",
+       "chgRank": 0,
+       "title": "",
+       "analyse": ""
       },
       {
        "rank": 22,
-       "code": "002724",
-       "name": "海洋王",
-       "heat": 208929,
-       "heatTxt": "20.9万",
-       "chgRank": -1,
+       "code": "002969",
+       "name": "嘉美包装",
+       "heat": 24389,
+       "heatTxt": "2.4万",
+       "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 23,
-       "code": "000678",
-       "name": "襄阳轴承",
-       "heat": 196160,
-       "heatTxt": "19.6万",
+       "code": "600410",
+       "name": "华胜天成",
+       "heat": 24232,
+       "heatTxt": "2.4万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 24,
-       "code": "002101",
-       "name": "广东鸿图",
-       "heat": 189980,
-       "heatTxt": "19.0万",
+       "code": "600868",
+       "name": "梅雁吉祥",
+       "heat": 24051,
+       "heatTxt": "2.4万",
        "chgRank": 0,
-       "title": "机器人关节模组壳体+低空经济+创新基金",
-       "analyse": "行业原因： 1、12月18日，工信部等九部门印发《国家人形机器人产业标准体系建设指南》，我国首次从国家层面系统构建人形机器人标准体系。"
+       "title": "锑银矿开采过审+水电+BPO",
+       "analyse": "1、据2026年12月25日公告，全资子公司梅州市梅雁矿业有限公司《嵩溪锑银矿开采方案》通过专家组审查，拟将开采标高由+150米至-60米变更为+150米至-395米，生产规模由6万吨/年提升至25万吨/年"
       },
       {
        "rank": 25,
-       "code": "000525",
-       "name": "红太阳",
-       "heat": 172475,
-       "heatTxt": "17.2万",
+       "code": "000573",
+       "name": "粤宏远A",
+       "heat": 23961,
+       "heatTxt": "2.4万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 26,
-       "code": "000555",
-       "name": "神州信息",
-       "heat": 172444,
-       "heatTxt": "17.2万",
+       "code": "600293",
+       "name": "三峡新材",
+       "heat": 23307,
+       "heatTxt": "2.3万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "重组方案调整+赛纬重组+锂电电解液+浮法玻璃",
+       "analyse": "1、据2026年12月24日公告，公司12月23日董事会审议通过重组方案重大调整，拟将募集配套资金总额由不超过10亿元调增至不超过12亿元"
       },
       {
        "rank": 27,
-       "code": "300608",
-       "name": "思特奇",
-       "heat": 165726,
-       "heatTxt": "16.6万",
+       "code": "002724",
+       "name": "海洋王",
+       "heat": 23173,
+       "heatTxt": "2.3万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 28,
-       "code": "605179",
-       "name": "一鸣食品",
-       "heat": 158116,
-       "heatTxt": "15.8万",
+       "code": "002245",
+       "name": "蔚蓝锂芯",
+       "heat": 23133,
+       "heatTxt": "2.3万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 29,
-       "code": "002384",
-       "name": "东山精密",
-       "heat": 157489,
-       "heatTxt": "15.7万",
+       "code": "603221",
+       "name": "爱丽家居",
+       "heat": 22937,
+       "heatTxt": "2.3万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "拟收购欧康诺+存储测试+PVC地板",
+       "analyse": "1、据2026年12月24日公告，公司拟以现金5.997亿元收购武汉欧康诺电子科技股份有限公司92.27%股权，欧康诺主营以系统级测试SLT技术为核心的存储测试设备及测试服务"
       },
       {
        "rank": 30,
-       "code": "002918",
-       "name": "蒙娜丽莎",
-       "heat": 155042,
-       "heatTxt": "15.5万",
+       "code": "002583",
+       "name": "海能达",
+       "heat": 22750,
+       "heatTxt": "2.3万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "此前涨幅较大+机器人概念板块下跌",
+       "analyse": "1、据同花顺iFinD数据，海能达此前5个交易日累计上涨19.64%，此前20个交易日累计上涨51.08%。 2、据同花顺iFinD数据，截至12月25日9时34分，机器人概念板块涨跌幅为-1.12%，板块内近25只个股跌超5%，海能达下跌7.89%。"
       }
      ],
      "day": [
       {
        "rank": 1,
-       "code": "002242",
-       "name": "九阳股份",
-       "heat": 7174822,
-       "heatTxt": "717.5万",
+       "code": "002045",
+       "name": "国光电器",
+       "heat": 4949035,
+       "heatTxt": "494.9万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 2,
-       "code": "000158",
-       "name": "常山北明",
-       "heat": 7168545,
-       "heatTxt": "716.9万",
+       "code": "002086",
+       "name": "东方海洋",
+       "heat": 4203193,
+       "heatTxt": "420.3万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 3,
-       "code": "002086",
-       "name": "东方海洋",
-       "heat": 6401169,
-       "heatTxt": "640.1万",
+       "code": "002212",
+       "name": "天融信",
+       "heat": 4123843,
+       "heatTxt": "412.4万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "AI安全+网络安全+智算云",
+       "analyse": "1、据2026年12月24日投资者关系活动记录表，公司已构建“用AI+护AI”全栈产品矩阵，AI赋能安全与AI安全防护两大方向产品覆盖政府、金融、电信等行业，自研“天问大模型”已通过双备案。"
       },
       {
        "rank": 4,
-       "code": "002467",
-       "name": "二六三",
-       "heat": 5276980,
-       "heatTxt": "527.7万",
+       "code": "002104",
+       "name": "恒宝股份",
+       "heat": 3929616,
+       "heatTxt": "393.0万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "抗量子密码+量子安全+数字人民币+eSIM",
+       "analyse": "1、据2026年12月24日股票交易异常波动公告，公司关注到近期市场对“数字人民币”“抗量子密码”概念关注度较高，围绕“抗量子密码”领域进行了相关布局和技术预研"
       },
       {
        "rank": 5,
-       "code": "002368",
-       "name": "太极股份",
-       "heat": 4836236,
-       "heatTxt": "483.6万",
+       "code": "002268",
+       "name": "电科网安",
+       "heat": 3665960,
+       "heatTxt": "366.6万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 6,
-       "code": "300308",
-       "name": "中际旭创",
-       "heat": 4242379,
-       "heatTxt": "424.2万",
+       "code": "002242",
+       "name": "九阳股份",
+       "heat": 3647935,
+       "heatTxt": "364.8万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "估值显著高于同业+龙虎榜净卖出+年内累计涨幅较大",
+       "analyse": "1、据2026年11月26日公告，截至2026年11月24日，公司滚动市盈率404.9、静态市盈率227.32、市净率8.3，显著高于同行业可比上市公司平均水平。"
       },
       {
        "rank": 7,
-       "code": "002642",
-       "name": "荣联科技",
-       "heat": 3734113,
-       "heatTxt": "373.4万",
+       "code": "603232",
+       "name": "格尔软件",
+       "heat": 3491042,
+       "heatTxt": "349.1万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "抗量子密码+AI安全+网络安全",
+       "analyse": "1、据2026年12月22日股票交易风险提示公告，公司抗量子密码相关业务正处于市场推广初期，其收入占比极小，对公司营业收入及利润贡献极其有限"
       },
       {
        "rank": 8,
-       "code": "002583",
-       "name": "海能达",
-       "heat": 3632785,
-       "heatTxt": "363.3万",
+       "code": "000158",
+       "name": "常山北明",
+       "heat": 3221818,
+       "heatTxt": "322.2万",
+       "chgRank": 0,
+       "title": "此前涨幅较大+算力业务+软件业务",
+       "analyse": "1、据同花顺iFinD数据，常山北明此前20个交易日累计上涨32.78%，此前5个交易日累计上涨0.16%。 2、据2026年12月18日股票交易异常波动公告，公司确认不存在应披露而未披露的重大事项"
+      },
+      {
+       "rank": 9,
+       "code": "000888",
+       "name": "峨眉山A",
+       "heat": 3200422,
+       "heatTxt": "320.0万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
-       "rank": 9,
-       "code": "002017",
-       "name": "东信和平",
-       "heat": 3392215,
-       "heatTxt": "339.2万",
-       "chgRank": 0,
-       "title": "后量子密码+数字身份安全+央企",
-       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
-      },
-      {
        "rank": 10,
-       "code": "000888",
-       "name": "峨眉山A",
-       "heat": 3043129,
-       "heatTxt": "304.3万",
+       "code": "300308",
+       "name": "中际旭创",
+       "heat": 2886185,
+       "heatTxt": "288.6万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 11,
-       "code": "002268",
-       "name": "电科网安",
-       "heat": 3004355,
-       "heatTxt": "300.4万",
+       "code": "002467",
+       "name": "二六三",
+       "heat": 2842581,
+       "heatTxt": "284.3万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 12,
-       "code": "300502",
-       "name": "新易盛",
-       "heat": 2947760,
-       "heatTxt": "294.8万",
+       "code": "002439",
+       "name": "启明星辰",
+       "heat": 2501785,
+       "heatTxt": "250.2万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "AI安全+数据安全+前三季度扭亏",
+       "analyse": "1、据2026年12月2日官微，公司E-AIDR通过中国信通院首批智能体行为安全护栏能力评估，获评最高等级卓越级；"
       },
       {
        "rank": 13,
-       "code": "600410",
-       "name": "华胜天成",
-       "heat": 2656042,
-       "heatTxt": "265.6万",
-       "chgRank": 1,
+       "code": "000795",
+       "name": "英洛华",
+       "heat": 2473690,
+       "heatTxt": "247.4万",
+       "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 14,
-       "code": "000721",
-       "name": "西安饮食",
-       "heat": 2626856,
-       "heatTxt": "262.7万",
-       "chgRank": -1,
+       "code": "002017",
+       "name": "东信和平",
+       "heat": 2213148,
+       "heatTxt": "221.3万",
+       "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 15,
-       "code": "000795",
-       "name": "英洛华",
-       "heat": 2433761,
-       "heatTxt": "243.4万",
+       "code": "002101",
+       "name": "广东鸿图",
+       "heat": 2189275,
+       "heatTxt": "218.9万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "机器人关节模组壳体+低空经济+创新基金",
+       "analyse": "1、据2026年6月5日互动易，公司依托轻量化铝、镁合金精密成形技术优势，面向机器人关节模组壳体、外壳等精密结构件，持续为客户提供同步工程和产品制造服务。"
       },
       {
        "rank": 16,
-       "code": "002969",
-       "name": "嘉美包装",
-       "heat": 2337744,
-       "heatTxt": "233.8万",
+       "code": "002889",
+       "name": "东方嘉盛",
+       "heat": 2085497,
+       "heatTxt": "208.5万",
        "chgRank": 0,
-       "title": "京东注资追觅+实控人俞浩+金属包装+饮料灌装",
-       "analyse": "1、据21财经，12月23日，嘉美包装一字涨停。消息面上，12月22日，京东集团发布《关于助力追觅科技纾困发展的声明》，正式宣布决定向追觅科技注资，帮助企业走出阶段性资金困境"
+       "title": "光刻机保税维修+半导体供应链+智慧仓",
+       "analyse": "1、据2026年10月14日互动易，公司围绕半导体设备厂商在华售后市场及华南片区集成电路制造企业，提供保税寄售维修、备件管理、VMI仓储及快速响应等一体化供应链服务。"
       },
       {
        "rank": 17,
-       "code": "688836",
-       "name": "宇树科技",
-       "heat": 2189838,
-       "heatTxt": "219.0万",
-       "chgRank": 1,
+       "code": "000721",
+       "name": "西安饮食",
+       "heat": 1886212,
+       "heatTxt": "188.6万",
+       "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 18,
-       "code": "000678",
-       "name": "襄阳轴承",
-       "heat": 2148775,
-       "heatTxt": "214.9万",
-       "chgRank": -1,
+       "code": "002969",
+       "name": "嘉美包装",
+       "heat": 1818364,
+       "heatTxt": "181.8万",
+       "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 19,
-       "code": "002104",
-       "name": "恒宝股份",
-       "heat": 2110171,
-       "heatTxt": "211.0万",
+       "code": "600392",
+       "name": "盛和资源",
+       "heat": 1809506,
+       "heatTxt": "181.0万",
        "chgRank": 0,
-       "title": "量子安全+eSIM+数字货币",
-       "analyse": "行业原因： 据12月23日科创板日报报道，网络安全巨头派拓网络（Palo Alto Networks）正处于满负荷运转状态，其事件响应部门日均接到超过50个涉及AI工具黑客攻击的求助电话。"
+       "title": "稀土+股权转让+财政部实控",
+       "analyse": "行业原因： 据财闻，当地时间12月24日，特朗普明确表示将签署包含MATCH安排的《出口管制现代化法案》；稀土作为关键战略材料，反制预期持续受到市场关注。"
       },
       {
        "rank": 20,
-       "code": "000573",
-       "name": "粤宏远A",
-       "heat": 2003367,
-       "heatTxt": "200.3万",
+       "code": "603906",
+       "name": "龙蟠科技",
+       "heat": 1730532,
+       "heatTxt": "173.1万",
        "chgRank": 0,
-       "title": "",
-       "analyse": ""
+       "title": "磷酸铁锂+宁德时代产业链+固态电池材料",
+       "analyse": "1、据2026年12月21日龙蟠科技官微，公司旗下锂源科技荣获宁德时代2026“海外拓域奖”，印尼锂源基地3万吨磷酸铁锂项目已实现满产运行，规划12万吨项目已正式开工建设"
       },
       {
        "rank": 21,
-       "code": "002384",
-       "name": "东山精密",
-       "heat": 1962854,
-       "heatTxt": "196.3万",
+       "code": "002368",
+       "name": "太极股份",
+       "heat": 1727439,
+       "heatTxt": "172.7万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 22,
-       "code": "000525",
-       "name": "红太阳",
-       "heat": 1916272,
-       "heatTxt": "191.6万",
+       "code": "600410",
+       "name": "华胜天成",
+       "heat": 1722430,
+       "heatTxt": "172.2万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 23,
-       "code": "002197",
-       "name": "证通电子",
-       "heat": 1905849,
-       "heatTxt": "190.6万",
+       "code": "000573",
+       "name": "粤宏远A",
+       "heat": 1677909,
+       "heatTxt": "167.8万",
        "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 24,
-       "code": "002131",
-       "name": "利欧股份",
-       "heat": 1822454,
-       "heatTxt": "182.2万",
-       "chgRank": 1,
-       "title": "",
-       "analyse": ""
+       "code": "002583",
+       "name": "海能达",
+       "heat": 1550152,
+       "heatTxt": "155.0万",
+       "chgRank": 0,
+       "title": "此前涨幅较大+机器人概念板块下跌",
+       "analyse": "1、据同花顺iFinD数据，海能达此前5个交易日累计上涨19.64%，此前20个交易日累计上涨51.08%。 2、据同花顺iFinD数据，截至12月25日9时34分，机器人概念板块涨跌幅为-1.12%，板块内近25只个股跌超5%，海能达下跌7.89%。"
       },
       {
        "rank": 25,
-       "code": "605179",
-       "name": "一鸣食品",
-       "heat": 1818759,
-       "heatTxt": "181.9万",
-       "chgRank": -1,
-       "title": "",
-       "analyse": ""
+       "code": "002235",
+       "name": "安妮股份",
+       "heat": 1540391,
+       "heatTxt": "154.0万",
+       "chgRank": 0,
+       "title": "彩票印制+数据确权+防伪溯源+控制权变更",
+       "analyse": "1、据2025年年报及2026年5月15日投资者关系活动记录表，公司为国家彩票中心提供产品制造供应与服务，在福利彩票印制方面常年占据较高市场份额"
       },
       {
        "rank": 26,
-       "code": "000555",
-       "name": "神州信息",
-       "heat": 1686986,
-       "heatTxt": "168.7万",
-       "chgRank": 1,
+       "code": "300502",
+       "name": "新易盛",
+       "heat": 1523740,
+       "heatTxt": "152.4万",
+       "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 27,
-       "code": "002432",
-       "name": "九安医疗",
-       "heat": 1684603,
-       "heatTxt": "168.5万",
-       "chgRank": -1,
+       "code": "002724",
+       "name": "海洋王",
+       "heat": 1509585,
+       "heatTxt": "151.0万",
+       "chgRank": 0,
        "title": "",
        "analyse": ""
       },
       {
        "rank": 28,
-       "code": "601360",
-       "name": "三六零",
-       "heat": 1643349,
-       "heatTxt": "164.3万",
-       "chgRank": 2,
-       "title": "",
-       "analyse": ""
+       "code": "600120",
+       "name": "浙江东方",
+       "heat": 1503428,
+       "heatTxt": "150.3万",
+       "chgRank": 0,
+       "title": "量子科技+金融控股+浙江国资",
+       "analyse": "1、据2026年12月25日上海证券报报道，量子科技产业化提速，抗量子安全迎来新机遇，公司下属浙江神州量子通信技术有限公司致力于量子保密通信干线的建设和运营。"
       },
       {
        "rank": 29,
-       "code": "002724",
-       "name": "海洋王",
-       "heat": 1631932,
-       "heatTxt": "163.2万",
-       "chgRank": -1,
-       "title": "",
-       "analyse": ""
+       "code": "600868",
+       "name": "梅雁吉祥",
+       "heat": 1481014,
+       "heatTxt": "148.1万",
+       "chgRank": 0,
+       "title": "锑银矿开采过审+水电+BPO",
+       "analyse": "1、据2026年12月25日公告，全资子公司梅州市梅雁矿业有限公司《嵩溪锑银矿开采方案》通过专家组审查，拟将开采标高由+150米至-60米变更为+150米至-395米，生产规模由6万吨/年提升至25万吨/年"
       },
       {
        "rank": 30,
-       "code": "002119",
-       "name": "康强电子",
-       "heat": 1583795,
-       "heatTxt": "158.4万",
-       "chgRank": 2,
-       "title": "",
-       "analyse": ""
+       "code": "002642",
+       "name": "荣联科技",
+       "heat": 1469582,
+       "heatTxt": "147.0万",
+       "chgRank": 0,
+       "title": "未开展国产芯片设计生产业务+系统集成项目尚未签署正式合同",
+       "analyse": "1、据同花顺iFinD数据，荣联科技此前20个交易日累计上涨57.62%，此前5个交易日累计上涨30.26%；12月22日公告显示公司最新市盈率388.37、最新滚动市盈率428.32，所属软件和信息技术服务业最新滚动市盈率56.02"
       }
      ]
     }
    },
    "heatArchive": [
-    {
-     "date": "2026-12-10",
-     "items": [
-      {
-       "code": "000158",
-       "name": "常山北明",
-       "heat": 7981191,
-       "rank": 1
-      },
-      {
-       "code": "600410",
-       "name": "华胜天成",
-       "heat": 6293056,
-       "rank": 2
-      },
-      {
-       "code": "600839",
-       "name": "四川长虹",
-       "heat": 6176191,
-       "rank": 3
-      },
-      {
-       "code": "002086",
-       "name": "东方海洋",
-       "heat": 5496857,
-       "rank": 4
-      },
-      {
-       "code": "002242",
-       "name": "九阳股份",
-       "heat": 5415618,
-       "rank": 5
-      },
-      {
-       "code": "002261",
-       "name": "拓维信息",
-       "heat": 4869823,
-       "rank": 6
-      },
-      {
-       "code": "000066",
-       "name": "中国长城",
-       "heat": 4641403,
-       "rank": 7
-      },
-      {
-       "code": "002131",
-       "name": "利欧股份",
-       "heat": 4154556,
-       "rank": 8
-      },
-      {
-       "code": "002268",
-       "name": "电科网安",
-       "heat": 4026664,
-       "rank": 9
-      },
-      {
-       "code": "002642",
-       "name": "荣联科技",
-       "heat": 3721839,
-       "rank": 10
-      },
-      {
-       "code": "002197",
-       "name": "证通电子",
-       "heat": 3402011,
-       "rank": 11
-      },
-      {
-       "code": "000521",
-       "name": "长虹美菱",
-       "heat": 3270253,
-       "rank": 12
-      },
-      {
-       "code": "000555",
-       "name": "神州信息",
-       "heat": 2828106,
-       "rank": 13
-      },
-      {
-       "code": "002456",
-       "name": "欧菲光",
-       "heat": 2813724,
-       "rank": 14
-      },
-      {
-       "code": "300308",
-       "name": "中际旭创",
-       "heat": 2499045,
-       "rank": 15
-      },
-      {
-       "code": "002685",
-       "name": "华东重机",
-       "heat": 2449770,
-       "rank": 16
-      },
-      {
-       "code": "300502",
-       "name": "新易盛",
-       "heat": 2264698,
-       "rank": 17
-      },
-      {
-       "code": "000062",
-       "name": "深圳华强",
-       "heat": 2106976,
-       "rank": 18
-      },
-      {
-       "code": "688825",
-       "name": "长鑫科技",
-       "heat": 2083533,
-       "rank": 19
-      },
-      {
-       "code": "603232",
-       "name": "格尔软件",
-       "heat": 2043630,
-       "rank": 20
-      },
-      {
-       "code": "000536",
-       "name": "华映科技",
-       "heat": 1991430,
-       "rank": 21
-      },
-      {
-       "code": "600198",
-       "name": "大唐电信",
-       "heat": 1935950,
-       "rank": 22
-      },
-      {
-       "code": "601579",
-       "name": "会稽山",
-       "heat": 1915942,
-       "rank": 23
-      },
-      {
-       "code": "002579",
-       "name": "中京电子",
-       "heat": 1854345,
-       "rank": 24
-      },
-      {
-       "code": "000592",
-       "name": "平潭发展",
-       "heat": 1850458,
-       "rank": 25
-      },
-      {
-       "code": "000721",
-       "name": "西安饮食",
-       "heat": 1802208,
-       "rank": 26
-      },
-      {
-       "code": "002384",
-       "name": "东山精密",
-       "heat": 1755761,
-       "rank": 27
-      },
-      {
-       "code": "003029",
-       "name": "吉大正元",
-       "heat": 1740289,
-       "rank": 28
-      },
-      {
-       "code": "000678",
-       "name": "襄阳轴承",
-       "heat": 1697481,
-       "rank": 29
-      },
-      {
-       "code": "002724",
-       "name": "海洋王",
-       "heat": 1682309,
-       "rank": 30
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "items": [
-      {
-       "code": "000158",
-       "name": "常山北明",
-       "heat": 8610976,
-       "rank": 1
-      },
-      {
-       "code": "600410",
-       "name": "华胜天成",
-       "heat": 6359262,
-       "rank": 2
-      },
-      {
-       "code": "600839",
-       "name": "四川长虹",
-       "heat": 5193514,
-       "rank": 3
-      },
-      {
-       "code": "002242",
-       "name": "九阳股份",
-       "heat": 4986610,
-       "rank": 4
-      },
-      {
-       "code": "002086",
-       "name": "东方海洋",
-       "heat": 4364831,
-       "rank": 5
-      },
-      {
-       "code": "002685",
-       "name": "华东重机",
-       "heat": 4284895,
-       "rank": 6
-      },
-      {
-       "code": "002261",
-       "name": "拓维信息",
-       "heat": 4271331,
-       "rank": 7
-      },
-      {
-       "code": "002642",
-       "name": "荣联科技",
-       "heat": 4011415,
-       "rank": 8
-      },
-      {
-       "code": "000066",
-       "name": "中国长城",
-       "heat": 3860793,
-       "rank": 9
-      },
-      {
-       "code": "000721",
-       "name": "西安饮食",
-       "heat": 3183489,
-       "rank": 10
-      },
-      {
-       "code": "000530",
-       "name": "冰山冷热",
-       "heat": 3152343,
-       "rank": 11
-      },
-      {
-       "code": "002268",
-       "name": "电科网安",
-       "heat": 2752400,
-       "rank": 12
-      },
-      {
-       "code": "002579",
-       "name": "中京电子",
-       "heat": 2693968,
-       "rank": 13
-      },
-      {
-       "code": "300308",
-       "name": "中际旭创",
-       "heat": 2557099,
-       "rank": 14
-      },
-      {
-       "code": "300502",
-       "name": "新易盛",
-       "heat": 2322958,
-       "rank": 15
-      },
-      {
-       "code": "601579",
-       "name": "会稽山",
-       "heat": 2322554,
-       "rank": 16
-      },
-      {
-       "code": "000555",
-       "name": "神州信息",
-       "heat": 2125317,
-       "rank": 17
-      },
-      {
-       "code": "002131",
-       "name": "利欧股份",
-       "heat": 1965707,
-       "rank": 18
-      },
-      {
-       "code": "002104",
-       "name": "恒宝股份",
-       "heat": 1959054,
-       "rank": 19
-      },
-      {
-       "code": "002456",
-       "name": "欧菲光",
-       "heat": 1933047,
-       "rank": 20
-      },
-      {
-       "code": "002197",
-       "name": "证通电子",
-       "heat": 1926841,
-       "rank": 21
-      },
-      {
-       "code": "000888",
-       "name": "峨眉山A",
-       "heat": 1904723,
-       "rank": 22
-      },
-      {
-       "code": "002017",
-       "name": "东信和平",
-       "heat": 1858659,
-       "rank": 23
-      },
-      {
-       "code": "000521",
-       "name": "长虹美菱",
-       "heat": 1842722,
-       "rank": 24
-      },
-      {
-       "code": "600198",
-       "name": "大唐电信",
-       "heat": 1790345,
-       "rank": 25
-      },
-      {
-       "code": "002384",
-       "name": "东山精密",
-       "heat": 1639963,
-       "rank": 26
-      },
-      {
-       "code": "688825",
-       "name": "长鑫科技",
-       "heat": 1623807,
-       "rank": 27
-      },
-      {
-       "code": "000592",
-       "name": "平潭发展",
-       "heat": 1604158,
-       "rank": 28
-      },
-      {
-       "code": "300750",
-       "name": "宁德时代",
-       "heat": 1459706,
-       "rank": 29
-      },
-      {
-       "code": "002148",
-       "name": "北纬科技",
-       "heat": 1412342,
-       "rank": 30
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "items": [
-      {
-       "code": "000158",
-       "name": "常山北明",
-       "heat": 8259833,
-       "rank": 1
-      },
-      {
-       "code": "600410",
-       "name": "华胜天成",
-       "heat": 7895154,
-       "rank": 2
-      },
-      {
-       "code": "002242",
-       "name": "九阳股份",
-       "heat": 5606909,
-       "rank": 3
-      },
-      {
-       "code": "002086",
-       "name": "东方海洋",
-       "heat": 4391913,
-       "rank": 4
-      },
-      {
-       "code": "300308",
-       "name": "中际旭创",
-       "heat": 4373407,
-       "rank": 5
-      },
-      {
-       "code": "600839",
-       "name": "四川长虹",
-       "heat": 4147480,
-       "rank": 6
-      },
-      {
-       "code": "002261",
-       "name": "拓维信息",
-       "heat": 4132892,
-       "rank": 7
-      },
-      {
-       "code": "002685",
-       "name": "华东重机",
-       "heat": 3948098,
-       "rank": 8
-      },
-      {
-       "code": "300502",
-       "name": "新易盛",
-       "heat": 3228913,
-       "rank": 9
-      },
-      {
-       "code": "000521",
-       "name": "长虹美菱",
-       "heat": 2857912,
-       "rank": 10
-      },
-      {
-       "code": "000721",
-       "name": "西安饮食",
-       "heat": 2676057,
-       "rank": 11
-      },
-      {
-       "code": "002642",
-       "name": "荣联科技",
-       "heat": 2609493,
-       "rank": 12
-      },
-      {
-       "code": "000530",
-       "name": "冰山冷热",
-       "heat": 2580144,
-       "rank": 13
-      },
-      {
-       "code": "002268",
-       "name": "电科网安",
-       "heat": 2344470,
-       "rank": 14
-      },
-      {
-       "code": "000066",
-       "name": "中国长城",
-       "heat": 2335049,
-       "rank": 15
-      },
-      {
-       "code": "688825",
-       "name": "长鑫科技",
-       "heat": 2086710,
-       "rank": 16
-      },
-      {
-       "code": "688836",
-       "name": "宇树科技",
-       "heat": 1937944,
-       "rank": 17
-      },
-      {
-       "code": "300750",
-       "name": "宁德时代",
-       "heat": 1935960,
-       "rank": 18
-      },
-      {
-       "code": "600467",
-       "name": "好当家",
-       "heat": 1920128,
-       "rank": 19
-      },
-      {
-       "code": "002708",
-       "name": "光洋股份",
-       "heat": 1891327,
-       "rank": 20
-      },
-      {
-       "code": "600797",
-       "name": "浙大网新",
-       "heat": 1767351,
-       "rank": 21
-      },
-      {
-       "code": "002384",
-       "name": "东山精密",
-       "heat": 1704887,
-       "rank": 22
-      },
-      {
-       "code": "300766",
-       "name": "每日互动",
-       "heat": 1666613,
-       "rank": 23
-      },
-      {
-       "code": "000678",
-       "name": "襄阳轴承",
-       "heat": 1596776,
-       "rank": 24
-      },
-      {
-       "code": "600519",
-       "name": "贵州茅台",
-       "heat": 1566040,
-       "rank": 25
-      },
-      {
-       "code": "000888",
-       "name": "峨眉山A",
-       "heat": 1519672,
-       "rank": 26
-      },
-      {
-       "code": "002579",
-       "name": "中京电子",
-       "heat": 1517005,
-       "rank": 27
-      },
-      {
-       "code": "601579",
-       "name": "会稽山",
-       "heat": 1484819,
-       "rank": 28
-      },
-      {
-       "code": "002131",
-       "name": "利欧股份",
-       "heat": 1466299,
-       "rank": 29
-      },
-      {
-       "code": "300394",
-       "name": "天孚通信",
-       "heat": 1453638,
-       "rank": 30
-      }
-     ]
-    },
     {
      "date": "2026-12-13",
      "items": [
@@ -8536,23 +7981,578 @@
        "rank": 30
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "items": [
+      {
+       "code": "002086",
+       "name": "东方海洋",
+       "heat": 6790351,
+       "rank": 1
+      },
+      {
+       "code": "002242",
+       "name": "九阳股份",
+       "heat": 5588058,
+       "rank": 2
+      },
+      {
+       "code": "000158",
+       "name": "常山北明",
+       "heat": 5090527,
+       "rank": 3
+      },
+      {
+       "code": "002467",
+       "name": "二六三",
+       "heat": 4457084,
+       "rank": 4
+      },
+      {
+       "code": "002017",
+       "name": "东信和平",
+       "heat": 3981403,
+       "rank": 5
+      },
+      {
+       "code": "002268",
+       "name": "电科网安",
+       "heat": 3522772,
+       "rank": 6
+      },
+      {
+       "code": "002104",
+       "name": "恒宝股份",
+       "heat": 3314172,
+       "rank": 7
+      },
+      {
+       "code": "300308",
+       "name": "中际旭创",
+       "heat": 3279000,
+       "rank": 8
+      },
+      {
+       "code": "000888",
+       "name": "峨眉山A",
+       "heat": 3264807,
+       "rank": 9
+      },
+      {
+       "code": "002368",
+       "name": "太极股份",
+       "heat": 3146247,
+       "rank": 10
+      },
+      {
+       "code": "002642",
+       "name": "荣联科技",
+       "heat": 2939951,
+       "rank": 11
+      },
+      {
+       "code": "002724",
+       "name": "海洋王",
+       "heat": 2936736,
+       "rank": 12
+      },
+      {
+       "code": "600410",
+       "name": "华胜天成",
+       "heat": 2743741,
+       "rank": 13
+      },
+      {
+       "code": "002583",
+       "name": "海能达",
+       "heat": 2629990,
+       "rank": 14
+      },
+      {
+       "code": "000721",
+       "name": "西安饮食",
+       "heat": 2423837,
+       "rank": 15
+      },
+      {
+       "code": "000795",
+       "name": "英洛华",
+       "heat": 2410218,
+       "rank": 16
+      },
+      {
+       "code": "002969",
+       "name": "嘉美包装",
+       "heat": 2401263,
+       "rank": 17
+      },
+      {
+       "code": "300502",
+       "name": "新易盛",
+       "heat": 2379080,
+       "rank": 18
+      },
+      {
+       "code": "000573",
+       "name": "粤宏远A",
+       "heat": 2136089,
+       "rank": 19
+      },
+      {
+       "code": "300674",
+       "name": "宇信科技",
+       "heat": 1891245,
+       "rank": 20
+      },
+      {
+       "code": "002101",
+       "name": "广东鸿图",
+       "heat": 1875297,
+       "rank": 21
+      },
+      {
+       "code": "688836",
+       "name": "宇树科技",
+       "heat": 1854153,
+       "rank": 22
+      },
+      {
+       "code": "000678",
+       "name": "襄阳轴承",
+       "heat": 1809071,
+       "rank": 23
+      },
+      {
+       "code": "002212",
+       "name": "天融信",
+       "heat": 1736665,
+       "rank": 24
+      },
+      {
+       "code": "002384",
+       "name": "东山精密",
+       "heat": 1713887,
+       "rank": 25
+      },
+      {
+       "code": "003040",
+       "name": "楚天龙",
+       "heat": 1636028,
+       "rank": 26
+      },
+      {
+       "code": "601360",
+       "name": "三六零",
+       "heat": 1604583,
+       "rank": 27
+      },
+      {
+       "code": "000555",
+       "name": "神州信息",
+       "heat": 1550878,
+       "rank": 28
+      },
+      {
+       "code": "002131",
+       "name": "利欧股份",
+       "heat": 1506455,
+       "rank": 29
+      },
+      {
+       "code": "603667",
+       "name": "五洲新春",
+       "heat": 1498936,
+       "rank": 30
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "items": [
+      {
+       "code": "002086",
+       "name": "东方海洋",
+       "heat": 6078278,
+       "rank": 1
+      },
+      {
+       "code": "000158",
+       "name": "常山北明",
+       "heat": 4975700,
+       "rank": 2
+      },
+      {
+       "code": "002242",
+       "name": "九阳股份",
+       "heat": 4093776,
+       "rank": 3
+      },
+      {
+       "code": "002467",
+       "name": "二六三",
+       "heat": 4027698,
+       "rank": 4
+      },
+      {
+       "code": "300308",
+       "name": "中际旭创",
+       "heat": 3940468,
+       "rank": 5
+      },
+      {
+       "code": "002268",
+       "name": "电科网安",
+       "heat": 3755594,
+       "rank": 6
+      },
+      {
+       "code": "000888",
+       "name": "峨眉山A",
+       "heat": 3598629,
+       "rank": 7
+      },
+      {
+       "code": "002724",
+       "name": "海洋王",
+       "heat": 3510941,
+       "rank": 8
+      },
+      {
+       "code": "002045",
+       "name": "国光电器",
+       "heat": 3384876,
+       "rank": 9
+      },
+      {
+       "code": "000795",
+       "name": "英洛华",
+       "heat": 2987164,
+       "rank": 10
+      },
+      {
+       "code": "002104",
+       "name": "恒宝股份",
+       "heat": 2978143,
+       "rank": 11
+      },
+      {
+       "code": "603232",
+       "name": "格尔软件",
+       "heat": 2955170,
+       "rank": 12
+      },
+      {
+       "code": "002017",
+       "name": "东信和平",
+       "heat": 2930784,
+       "rank": 13
+      },
+      {
+       "code": "000721",
+       "name": "西安饮食",
+       "heat": 2522014,
+       "rank": 14
+      },
+      {
+       "code": "002969",
+       "name": "嘉美包装",
+       "heat": 2486848,
+       "rank": 15
+      },
+      {
+       "code": "300502",
+       "name": "新易盛",
+       "heat": 2468127,
+       "rank": 16
+      },
+      {
+       "code": "600410",
+       "name": "华胜天成",
+       "heat": 2438051,
+       "rank": 17
+      },
+      {
+       "code": "002368",
+       "name": "太极股份",
+       "heat": 2357878,
+       "rank": 18
+      },
+      {
+       "code": "002384",
+       "name": "东山精密",
+       "heat": 2026531,
+       "rank": 19
+      },
+      {
+       "code": "002583",
+       "name": "海能达",
+       "heat": 2006127,
+       "rank": 20
+      },
+      {
+       "code": "002212",
+       "name": "天融信",
+       "heat": 1814713,
+       "rank": 21
+      },
+      {
+       "code": "603122",
+       "name": "合富中国",
+       "heat": 1788090,
+       "rank": 22
+      },
+      {
+       "code": "000573",
+       "name": "粤宏远A",
+       "heat": 1755038,
+       "rank": 23
+      },
+      {
+       "code": "002642",
+       "name": "荣联科技",
+       "heat": 1638090,
+       "rank": 24
+      },
+      {
+       "code": "688825",
+       "name": "长鑫科技",
+       "heat": 1636983,
+       "rank": 25
+      },
+      {
+       "code": "002119",
+       "name": "康强电子",
+       "heat": 1557489,
+       "rank": 26
+      },
+      {
+       "code": "002101",
+       "name": "广东鸿图",
+       "heat": 1536456,
+       "rank": 27
+      },
+      {
+       "code": "003040",
+       "name": "楚天龙",
+       "heat": 1449539,
+       "rank": 28
+      },
+      {
+       "code": "000592",
+       "name": "平潭发展",
+       "heat": 1441885,
+       "rank": 29
+      },
+      {
+       "code": "601398",
+       "name": "工商银行",
+       "heat": 1438642,
+       "rank": 30
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "items": [
+      {
+       "code": "002045",
+       "name": "国光电器",
+       "heat": 4949035,
+       "rank": 1
+      },
+      {
+       "code": "002086",
+       "name": "东方海洋",
+       "heat": 4203193,
+       "rank": 2
+      },
+      {
+       "code": "002212",
+       "name": "天融信",
+       "heat": 4123843,
+       "rank": 3
+      },
+      {
+       "code": "002104",
+       "name": "恒宝股份",
+       "heat": 3929616,
+       "rank": 4
+      },
+      {
+       "code": "002268",
+       "name": "电科网安",
+       "heat": 3665960,
+       "rank": 5
+      },
+      {
+       "code": "002242",
+       "name": "九阳股份",
+       "heat": 3647935,
+       "rank": 6
+      },
+      {
+       "code": "603232",
+       "name": "格尔软件",
+       "heat": 3491042,
+       "rank": 7
+      },
+      {
+       "code": "000158",
+       "name": "常山北明",
+       "heat": 3221818,
+       "rank": 8
+      },
+      {
+       "code": "000888",
+       "name": "峨眉山A",
+       "heat": 3200422,
+       "rank": 9
+      },
+      {
+       "code": "300308",
+       "name": "中际旭创",
+       "heat": 2886185,
+       "rank": 10
+      },
+      {
+       "code": "002467",
+       "name": "二六三",
+       "heat": 2842581,
+       "rank": 11
+      },
+      {
+       "code": "002439",
+       "name": "启明星辰",
+       "heat": 2501785,
+       "rank": 12
+      },
+      {
+       "code": "000795",
+       "name": "英洛华",
+       "heat": 2473690,
+       "rank": 13
+      },
+      {
+       "code": "002017",
+       "name": "东信和平",
+       "heat": 2213148,
+       "rank": 14
+      },
+      {
+       "code": "002101",
+       "name": "广东鸿图",
+       "heat": 2189275,
+       "rank": 15
+      },
+      {
+       "code": "002889",
+       "name": "东方嘉盛",
+       "heat": 2085497,
+       "rank": 16
+      },
+      {
+       "code": "000721",
+       "name": "西安饮食",
+       "heat": 1886212,
+       "rank": 17
+      },
+      {
+       "code": "002969",
+       "name": "嘉美包装",
+       "heat": 1818364,
+       "rank": 18
+      },
+      {
+       "code": "600392",
+       "name": "盛和资源",
+       "heat": 1809506,
+       "rank": 19
+      },
+      {
+       "code": "603906",
+       "name": "龙蟠科技",
+       "heat": 1730532,
+       "rank": 20
+      },
+      {
+       "code": "002368",
+       "name": "太极股份",
+       "heat": 1727439,
+       "rank": 21
+      },
+      {
+       "code": "600410",
+       "name": "华胜天成",
+       "heat": 1722430,
+       "rank": 22
+      },
+      {
+       "code": "000573",
+       "name": "粤宏远A",
+       "heat": 1677909,
+       "rank": 23
+      },
+      {
+       "code": "002583",
+       "name": "海能达",
+       "heat": 1550152,
+       "rank": 24
+      },
+      {
+       "code": "002235",
+       "name": "安妮股份",
+       "heat": 1540391,
+       "rank": 25
+      },
+      {
+       "code": "300502",
+       "name": "新易盛",
+       "heat": 1523740,
+       "rank": 26
+      },
+      {
+       "code": "002724",
+       "name": "海洋王",
+       "heat": 1509585,
+       "rank": 27
+      },
+      {
+       "code": "600120",
+       "name": "浙江东方",
+       "heat": 1503428,
+       "rank": 28
+      },
+      {
+       "code": "600868",
+       "name": "梅雁吉祥",
+       "heat": 1481014,
+       "rank": 29
+      },
+      {
+       "code": "002642",
+       "name": "荣联科技",
+       "heat": 1469582,
+       "rank": 30
+      }
+     ]
     }
    ]
   },
   "hk": {
    "present": true,
-   "dataDate": "2026-12-24",
+   "dataDate": "2026-12-27",
    "sourceLabel": "东方财富 · 实时行情",
    "quotes": [
     {
      "key": "sh",
      "secid": "1.000001",
      "name": "上证指数",
-     "price": 3580.36,
-     "priceTxt": "3580.36",
-     "chgPct": 0.05,
-     "chgTxt": "+0.05%",
-     "dayTxt": "+1.73",
+     "price": 3557.74,
+     "priceTxt": "3557.74",
+     "chgPct": -0.72,
+     "chgTxt": "-0.72%",
+     "dayTxt": "-25.98",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8560,17 +8560,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": 1
+     "dir": -1
     },
     {
      "key": "sz",
      "secid": "0.399001",
      "name": "深证成指",
-     "price": 10483.91,
-     "priceTxt": "10483.91",
-     "chgPct": 0.45,
-     "chgTxt": "+0.45%",
-     "dayTxt": "+46.62",
+     "price": 10310.05,
+     "priceTxt": "10310.05",
+     "chgPct": -1.6,
+     "chgTxt": "-1.60%",
+     "dayTxt": "-168.01",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8578,17 +8578,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": 1
+     "dir": -1
     },
     {
      "key": "cyb",
      "secid": "0.399006",
      "name": "创业板指",
-     "price": 2238.77,
-     "priceTxt": "2238.77",
-     "chgPct": 0.51,
-     "chgTxt": "+0.51%",
-     "dayTxt": "+11.44",
+     "price": 2189.33,
+     "priceTxt": "2189.33",
+     "chgPct": -2.18,
+     "chgTxt": "-2.18%",
+     "dayTxt": "-48.71",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8596,17 +8596,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": 1
+     "dir": -1
     },
     {
      "key": "hs300",
      "secid": "1.000300",
      "name": "沪深300",
-     "price": 3926.62,
-     "priceTxt": "3926.62",
-     "chgPct": -0.07,
-     "chgTxt": "-0.07%",
-     "dayTxt": "-2.83",
+     "price": 3902.84,
+     "priceTxt": "3902.84",
+     "chgPct": -0.68,
+     "chgTxt": "-0.68%",
+     "dayTxt": "-26.66",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8620,11 +8620,11 @@
      "key": "kc50",
      "secid": "1.000688",
      "name": "科创50",
-     "price": 1261.95,
-     "priceTxt": "1261.95",
-     "chgPct": 1.26,
-     "chgTxt": "+1.26%",
-     "dayTxt": "+15.74",
+     "price": 1234.62,
+     "priceTxt": "1234.62",
+     "chgPct": -2.25,
+     "chgTxt": "-2.25%",
+     "dayTxt": "-28.44",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -8632,7 +8632,7 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": 1
+     "dir": -1
     },
     {
      "key": "hsi",
@@ -8692,11 +8692,11 @@
      "key": "gold",
      "secid": "101.GC00Y",
      "name": "COMEX 黄金",
-     "price": 3672.3,
-     "priceTxt": "3672.30",
-     "chgPct": 1.48,
-     "chgTxt": "+1.48%",
-     "dayTxt": "+53.70",
+     "price": 3651.5,
+     "priceTxt": "3651.50",
+     "chgPct": 0.91,
+     "chgTxt": "+0.91%",
+     "dayTxt": "+32.90",
      "unit": "美元/盎司",
      "dp": 2,
      "role": "macro",
@@ -8710,11 +8710,11 @@
      "key": "brent",
      "secid": "112.B00Y",
      "name": "布伦特原油",
-     "price": 87.51,
-     "priceTxt": "87.51",
-     "chgPct": -1.06,
-     "chgTxt": "-1.06%",
-     "dayTxt": "-0.94",
+     "price": 87.97,
+     "priceTxt": "87.97",
+     "chgPct": -0.54,
+     "chgTxt": "-0.54%",
+     "dayTxt": "-0.48",
      "unit": "美元/桶",
      "dp": 2,
      "role": "macro",
@@ -8728,11 +8728,11 @@
      "key": "wti",
      "secid": "102.CL00Y",
      "name": "NYMEX 原油",
-     "price": 80.61,
-     "priceTxt": "80.61",
-     "chgPct": -0.84,
-     "chgTxt": "-0.84%",
-     "dayTxt": "-0.68",
+     "price": 80.63,
+     "priceTxt": "80.63",
+     "chgPct": -0.81,
+     "chgTxt": "-0.81%",
+     "dayTxt": "-0.66",
      "unit": "美元/桶",
      "dp": 2,
      "role": "macro",
@@ -8746,11 +8746,11 @@
      "key": "dxy",
      "secid": "100.UDI",
      "name": "美元指数",
-     "price": 106.24,
-     "priceTxt": "106.24",
-     "chgPct": -0.08,
-     "chgTxt": "-0.08%",
-     "dayTxt": "-0.09",
+     "price": 105.96,
+     "priceTxt": "105.96",
+     "chgPct": -0.16,
+     "chgTxt": "-0.16%",
+     "dayTxt": "-0.17",
      "unit": "",
      "dp": 2,
      "role": "macro",
@@ -8764,11 +8764,11 @@
      "key": "us10y",
      "secid": "171.US10Y",
      "name": "美国 10 年期国债收益率",
-     "price": 5.0115,
-     "priceTxt": "5.011",
-     "chgPct": -0.16,
-     "chgTxt": "-0.16%",
-     "dayTxt": "-0.008",
+     "price": 5.0337,
+     "priceTxt": "5.034",
+     "chgPct": -0.04,
+     "chgTxt": "-0.04%",
+     "dayTxt": "-0.002",
      "unit": "%",
      "dp": 3,
      "role": "macro",
@@ -8787,11 +8787,11 @@
        "key": "sh",
        "secid": "1.000001",
        "name": "上证指数",
-       "price": 3580.36,
-       "priceTxt": "3580.36",
-       "chgPct": 0.05,
-       "chgTxt": "+0.05%",
-       "dayTxt": "+1.73",
+       "price": 3557.74,
+       "priceTxt": "3557.74",
+       "chgPct": -0.72,
+       "chgTxt": "-0.72%",
+       "dayTxt": "-25.98",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8799,17 +8799,17 @@
        "drag": false,
        "isYield": false,
        "noise": 0.3,
-       "dir": 1
+       "dir": -1
       },
       {
        "key": "sz",
        "secid": "0.399001",
        "name": "深证成指",
-       "price": 10483.91,
-       "priceTxt": "10483.91",
-       "chgPct": 0.45,
-       "chgTxt": "+0.45%",
-       "dayTxt": "+46.62",
+       "price": 10310.05,
+       "priceTxt": "10310.05",
+       "chgPct": -1.6,
+       "chgTxt": "-1.60%",
+       "dayTxt": "-168.01",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8817,17 +8817,17 @@
        "drag": false,
        "isYield": false,
        "noise": 0.3,
-       "dir": 1
+       "dir": -1
       },
       {
        "key": "cyb",
        "secid": "0.399006",
        "name": "创业板指",
-       "price": 2238.77,
-       "priceTxt": "2238.77",
-       "chgPct": 0.51,
-       "chgTxt": "+0.51%",
-       "dayTxt": "+11.44",
+       "price": 2189.33,
+       "priceTxt": "2189.33",
+       "chgPct": -2.18,
+       "chgTxt": "-2.18%",
+       "dayTxt": "-48.71",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8835,17 +8835,17 @@
        "drag": false,
        "isYield": false,
        "noise": 0.3,
-       "dir": 1
+       "dir": -1
       },
       {
        "key": "hs300",
        "secid": "1.000300",
        "name": "沪深300",
-       "price": 3926.62,
-       "priceTxt": "3926.62",
-       "chgPct": -0.07,
-       "chgTxt": "-0.07%",
-       "dayTxt": "-2.83",
+       "price": 3902.84,
+       "priceTxt": "3902.84",
+       "chgPct": -0.68,
+       "chgTxt": "-0.68%",
+       "dayTxt": "-26.66",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8859,11 +8859,11 @@
        "key": "kc50",
        "secid": "1.000688",
        "name": "科创50",
-       "price": 1261.95,
-       "priceTxt": "1261.95",
-       "chgPct": 1.26,
-       "chgTxt": "+1.26%",
-       "dayTxt": "+15.74",
+       "price": 1234.62,
+       "priceTxt": "1234.62",
+       "chgPct": -2.25,
+       "chgTxt": "-2.25%",
+       "dayTxt": "-28.44",
        "unit": "点",
        "dp": 2,
        "role": "index",
@@ -8871,7 +8871,7 @@
        "drag": false,
        "isYield": false,
        "noise": 0.3,
-       "dir": 1
+       "dir": -1
       }
      ]
     },
@@ -8936,11 +8936,11 @@
        "key": "dxy",
        "secid": "100.UDI",
        "name": "美元指数",
-       "price": 106.24,
-       "priceTxt": "106.24",
-       "chgPct": -0.08,
-       "chgTxt": "-0.08%",
-       "dayTxt": "-0.09",
+       "price": 105.96,
+       "priceTxt": "105.96",
+       "chgPct": -0.16,
+       "chgTxt": "-0.16%",
+       "dayTxt": "-0.17",
        "unit": "",
        "dp": 2,
        "role": "macro",
@@ -8954,11 +8954,11 @@
        "key": "us10y",
        "secid": "171.US10Y",
        "name": "美国 10 年期国债收益率",
-       "price": 5.0115,
-       "priceTxt": "5.011",
-       "chgPct": -0.16,
-       "chgTxt": "-0.16%",
-       "dayTxt": "-0.008",
+       "price": 5.0337,
+       "priceTxt": "5.034",
+       "chgPct": -0.04,
+       "chgTxt": "-0.04%",
+       "dayTxt": "-0.002",
        "unit": "%",
        "dp": 3,
        "role": "macro",
@@ -9032,11 +9032,11 @@
      "key": "sh",
      "secid": "1.000001",
      "name": "上证指数",
-     "price": 3580.36,
-     "priceTxt": "3580.36",
-     "chgPct": 0.05,
-     "chgTxt": "+0.05%",
-     "dayTxt": "+1.73",
+     "price": 3557.74,
+     "priceTxt": "3557.74",
+     "chgPct": -0.72,
+     "chgTxt": "-0.72%",
+     "dayTxt": "-25.98",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9044,17 +9044,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": 1
+     "dir": -1
     },
     {
      "key": "sz",
      "secid": "0.399001",
      "name": "深证成指",
-     "price": 10483.91,
-     "priceTxt": "10483.91",
-     "chgPct": 0.45,
-     "chgTxt": "+0.45%",
-     "dayTxt": "+46.62",
+     "price": 10310.05,
+     "priceTxt": "10310.05",
+     "chgPct": -1.6,
+     "chgTxt": "-1.60%",
+     "dayTxt": "-168.01",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9062,17 +9062,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": 1
+     "dir": -1
     },
     {
      "key": "cyb",
      "secid": "0.399006",
      "name": "创业板指",
-     "price": 2238.77,
-     "priceTxt": "2238.77",
-     "chgPct": 0.51,
-     "chgTxt": "+0.51%",
-     "dayTxt": "+11.44",
+     "price": 2189.33,
+     "priceTxt": "2189.33",
+     "chgPct": -2.18,
+     "chgTxt": "-2.18%",
+     "dayTxt": "-48.71",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9080,17 +9080,17 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": 1
+     "dir": -1
     },
     {
      "key": "hs300",
      "secid": "1.000300",
      "name": "沪深300",
-     "price": 3926.62,
-     "priceTxt": "3926.62",
-     "chgPct": -0.07,
-     "chgTxt": "-0.07%",
-     "dayTxt": "-2.83",
+     "price": 3902.84,
+     "priceTxt": "3902.84",
+     "chgPct": -0.68,
+     "chgTxt": "-0.68%",
+     "dayTxt": "-26.66",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9104,11 +9104,11 @@
      "key": "kc50",
      "secid": "1.000688",
      "name": "科创50",
-     "price": 1261.95,
-     "priceTxt": "1261.95",
-     "chgPct": 1.26,
-     "chgTxt": "+1.26%",
-     "dayTxt": "+15.74",
+     "price": 1234.62,
+     "priceTxt": "1234.62",
+     "chgPct": -2.25,
+     "chgTxt": "-2.25%",
+     "dayTxt": "-28.44",
      "unit": "点",
      "dp": 2,
      "role": "index",
@@ -9116,7 +9116,7 @@
      "drag": false,
      "isYield": false,
      "noise": 0.3,
-     "dir": 1
+     "dir": -1
     }
    ],
    "macro": [
@@ -9124,11 +9124,11 @@
      "key": "gold",
      "secid": "101.GC00Y",
      "name": "COMEX 黄金",
-     "price": 3672.3,
-     "priceTxt": "3672.30",
-     "chgPct": 1.48,
-     "chgTxt": "+1.48%",
-     "dayTxt": "+53.70",
+     "price": 3651.5,
+     "priceTxt": "3651.50",
+     "chgPct": 0.91,
+     "chgTxt": "+0.91%",
+     "dayTxt": "+32.90",
      "unit": "美元/盎司",
      "dp": 2,
      "role": "macro",
@@ -9142,11 +9142,11 @@
      "key": "brent",
      "secid": "112.B00Y",
      "name": "布伦特原油",
-     "price": 87.51,
-     "priceTxt": "87.51",
-     "chgPct": -1.06,
-     "chgTxt": "-1.06%",
-     "dayTxt": "-0.94",
+     "price": 87.97,
+     "priceTxt": "87.97",
+     "chgPct": -0.54,
+     "chgTxt": "-0.54%",
+     "dayTxt": "-0.48",
      "unit": "美元/桶",
      "dp": 2,
      "role": "macro",
@@ -9160,11 +9160,11 @@
      "key": "wti",
      "secid": "102.CL00Y",
      "name": "NYMEX 原油",
-     "price": 80.61,
-     "priceTxt": "80.61",
-     "chgPct": -0.84,
-     "chgTxt": "-0.84%",
-     "dayTxt": "-0.68",
+     "price": 80.63,
+     "priceTxt": "80.63",
+     "chgPct": -0.81,
+     "chgTxt": "-0.81%",
+     "dayTxt": "-0.66",
      "unit": "美元/桶",
      "dp": 2,
      "role": "macro",
@@ -9178,11 +9178,11 @@
      "key": "dxy",
      "secid": "100.UDI",
      "name": "美元指数",
-     "price": 106.24,
-     "priceTxt": "106.24",
-     "chgPct": -0.08,
-     "chgTxt": "-0.08%",
-     "dayTxt": "-0.09",
+     "price": 105.96,
+     "priceTxt": "105.96",
+     "chgPct": -0.16,
+     "chgTxt": "-0.16%",
+     "dayTxt": "-0.17",
      "unit": "",
      "dp": 2,
      "role": "macro",
@@ -9196,11 +9196,11 @@
      "key": "us10y",
      "secid": "171.US10Y",
      "name": "美国 10 年期国债收益率",
-     "price": 5.0115,
-     "priceTxt": "5.011",
-     "chgPct": -0.16,
-     "chgTxt": "-0.16%",
-     "dayTxt": "-0.008",
+     "price": 5.0337,
+     "priceTxt": "5.034",
+     "chgPct": -0.04,
+     "chgTxt": "-0.04%",
+     "dayTxt": "-0.002",
      "unit": "%",
      "dp": 3,
      "role": "macro",
@@ -9211,7 +9211,7 @@
      "dir": -1
     }
    ],
-   "snapshotAt": "2026-12-24T06:31:13.156Z"
+   "snapshotAt": "2026-12-26T17:47:14.559Z"
   },
   "news": {
    "present": true,
@@ -11997,7 +11997,7 @@
     {
      "key": "heat",
      "label": "热度",
-     "value": 91,
+     "value": 87,
      "tone": "high",
      "note": "封板率 60% + 人气榜热度集中度 40%",
      "level": "偏高"
@@ -12054,7 +12054,7 @@
       "涨停家数 413 只（近 6 个交易日分位 100%）",
       "连板 26 只，最高 6 连板，占涨停总数 9%",
       "涨停集中板块：芯片概念(200)　华为概念(155)　机器人概念(129)　数据中心(AIDC)(116)",
-      "人气榜前五：东方海洋　常山北明　太极股份　二六三　荣联科技"
+      "人气榜前五：恒宝股份　国光电器　东方海洋　电科网安　天融信"
      ]
     }
    ],
@@ -12075,20 +12075,21 @@
   }
  },
  "fetch": {
-  "today": "2026-12-24",
-  "tradeDate": "2026-12-23",
+  "today": "2026-12-27",
+  "tradeDate": "2026-12-25",
   "baselineDates": [
-   "2026-12-15",
-   "2026-12-16",
    "2026-12-17",
    "2026-12-18",
    "2026-12-21",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24"
   ],
   "failures": [],
   "carried": [
-   "astock（新 852 < 旧 1247）",
-   "news（新 149 < 旧 150）",
+   "aihot（新 93 < 旧 112）",
+   "astock（新 856 < 旧 1247）",
+   "news（新 111 < 旧 150）",
    "radar（随 astock/hotlist 重算）"
   ]
  }
